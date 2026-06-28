@@ -1,0 +1,3765 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HU KEI LAM | Personal Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Playfair+Display:wght@500;600;700&family=Dancing+Script:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --primary: #D4879A;
+      --primary-dark: #B8607A;
+      --primary-light: #F0C4D0;
+      --accent: #E8A0B4;
+      --accent-dark: #C97A8F;
+      --bg: #FFF5F7;
+      --bg-alt: #FFEBEF;
+      --white: #FFFFFF;
+      --text: #4A3340;
+      --text-light: #7A5F6A;
+      --border: #F0D0D8;
+      --shadow: 0 4px 20px rgba(200, 130, 150, 0.12);
+      --shadow-hover: 0 12px 36px rgba(200, 130, 150, 0.22);
+      --radius: 16px;
+      --radius-sm: 10px;
+      --transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+      --glow: 0 0 30px rgba(232, 160, 180, 0.3);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24'%3E%3Cpath fill='%23D4879A' d='M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z'/%3E%3C/svg%3E"), auto;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Noto Sans TC', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    .custom-cursor {
+      position: fixed;
+      width: 12px;
+      height: 12px;
+      background: var(--primary);
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 9999;
+      transform: translate(-50%, -50%);
+      mix-blend-mode: multiply;
+      transition: width 0.2s ease, height 0.2s ease, opacity 0.2s ease;
+      opacity: 0.8;
+      box-shadow: 0 0 12px rgba(212, 135, 154, 0.6);
+    }
+
+    .custom-cursor.hover {
+      width: 24px;
+      height: 24px;
+      opacity: 0.6;
+    }
+
+    .snowflakes-container {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .snowflake {
+      position: absolute;
+      top: -10%;
+      color: #F5C4D3;
+      font-size: 1.2rem;
+      animation: snowfall linear infinite;
+      opacity: 0.7;
+      filter: blur(0.5px);
+      text-shadow: 0 0 6px rgba(245, 196, 211, 0.5);
+    }
+
+    @keyframes snowfall {
+      0% {
+        transform: translateY(-10vh) translateX(0) rotate(0deg);
+        opacity: 0;
+      }
+
+      10% {
+        opacity: 0.8;
+      }
+
+      90% {
+        opacity: 0.6;
+      }
+
+      100% {
+        transform: translateY(110vh) translateX(80px) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      box-shadow: 0 2px 24px rgba(180, 120, 140, 0.1);
+      z-index: 1000;
+      padding: 0 2rem;
+      transition: var(--transition);
+    }
+
+    .navbar.scrolled {
+      box-shadow: 0 4px 30px rgba(180, 120, 140, 0.18);
+      background: rgba(255, 255, 255, 0.95);
+    }
+
+    .nav-progress {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      height: 2px;
+      width: 0;
+      background: linear-gradient(90deg, var(--primary-light), var(--accent), var(--primary-dark));
+      transition: width 0.1s linear;
+      z-index: 1001;
+    }
+
+    .navbar .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 72px;
+    }
+
+    .nav-logo {
+      font-family: 'Dancing Script', cursive;
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      text-decoration: none;
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .nav-logo:hover {
+      color: var(--accent-dark);
+      transform: scale(1.06);
+      text-shadow: 0 0 20px rgba(232, 160, 180, 0.5);
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 0.3rem;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text);
+      padding: 0.55rem 1rem;
+      border-radius: 30px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      transition: var(--transition);
+      position: relative;
+      letter-spacing: 0.5px;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: 4px;
+      left: 50%;
+      transform: translateX(-50%) scaleX(0);
+      width: 18px;
+      height: 3px;
+      background: var(--accent);
+      border-radius: 2px;
+      transition: var(--transition);
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--primary-dark);
+      background: rgba(232, 160, 180, 0.12);
+    }
+
+    .nav-links a:hover::after,
+    .nav-links a.active::after {
+      transform: translateX(-50%) scaleX(1);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+    }
+
+    .lang-btn,
+    .pdf-btn {
+      padding: 0.4rem 0.9rem;
+      border: 1px solid var(--primary);
+      background: transparent;
+      color: var(--primary-dark);
+      border-radius: 20px;
+      cursor: pointer;
+      transition: var(--transition);
+      font-size: 0.78rem;
+      font-weight: 500;
+      font-family: inherit;
+    }
+
+    .lang-btn:hover,
+    .pdf-btn:hover {
+      background: var(--primary);
+      color: white;
+    }
+
+    .hamburger {
+      display: none;
+      font-size: 1.6rem;
+      cursor: pointer;
+      color: var(--primary-dark);
+      background: none;
+      border: none;
+      transition: var(--transition);
+      padding: 0.5rem;
+      border-radius: 50%;
+    }
+
+    .hamburger:hover {
+      background: rgba(232, 160, 180, 0.15);
+      transform: scale(1.1);
+    }
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(160deg, #FBE4EA 0%, #F5C4D3 25%, #FAD5DF 50%, #FBE4EA 75%, #F8D0DB 100%);
+      text-align: center;
+      padding: 6rem 2rem 4rem;
+      position: relative;
+      overflow: hidden;
+      z-index: 1;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -30%;
+      left: -30%;
+      width: 160%;
+      height: 160%;
+      background:
+        radial-gradient(circle at 25% 35%, rgba(255, 255, 255, 0.35) 0%, transparent 40%),
+        radial-gradient(circle at 70% 20%, rgba(255, 220, 230, 0.4) 0%, transparent 45%),
+        radial-gradient(circle at 40% 70%, rgba(255, 255, 255, 0.3) 0%, transparent 35%);
+      animation: heroShimmer 14s ease-in-out infinite;
+    }
+
+    @keyframes heroShimmer {
+
+      0%,
+      100% {
+        transform: translate(0, 0) rotate(0deg);
+      }
+
+      25% {
+        transform: translate(2%, 1%) rotate(1deg);
+      }
+
+      50% {
+        transform: translate(-1%, -1.5%) rotate(-1deg);
+      }
+
+      75% {
+        transform: translate(1.5%, 0.5%) rotate(0.5deg);
+      }
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 800px;
+    }
+
+    .hero-avatar {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      margin: 0 auto 1.8rem;
+      overflow: hidden;
+      box-shadow: 0 8px 30px rgba(200, 130, 150, 0.25), 0 0 0 8px rgba(255, 255, 255, 0.5);
+      animation: floatAvatar 4s ease-in-out infinite;
+    }
+
+    .hero-avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    @keyframes floatAvatar {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-10px);
+      }
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.7);
+      border: 1.5px solid rgba(200, 140, 160, 0.35);
+      color: var(--primary-dark);
+      padding: 0.55rem 1.8rem;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+      letter-spacing: 2.5px;
+      backdrop-filter: blur(10px);
+      transition: var(--transition);
+    }
+
+    .hero-badge:hover {
+      transform: scale(1.04);
+      box-shadow: var(--glow);
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3.8rem;
+      color: #5C2D3E;
+      margin-bottom: 0.4rem;
+      letter-spacing: 2px;
+      transition: var(--transition);
+      text-shadow: 0 2px 10px rgba(180, 110, 130, 0.15);
+    }
+
+    .hero h2 {
+      font-size: 1.25rem;
+      font-weight: 300;
+      color: #7A5563;
+      margin-bottom: 2rem;
+    }
+
+    .hero-stats {
+      display: flex;
+      justify-content: center;
+      gap: 3rem;
+      flex-wrap: wrap;
+      margin-top: 2.8rem;
+    }
+
+    .hero-stat {
+      text-align: center;
+      background: rgba(255, 255, 255, 0.55);
+      backdrop-filter: blur(10px);
+      padding: 1.2rem 1.8rem;
+      border-radius: var(--radius);
+      transition: var(--transition);
+      border: 1.5px solid rgba(255, 255, 255, 0.7);
+      cursor: default;
+    }
+
+    .hero-stat:hover {
+      transform: translateY(-6px) scale(1.03);
+      box-shadow: var(--shadow-hover);
+      background: rgba(255, 255, 255, 0.8);
+    }
+
+    .hero-stat-number {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.6rem;
+      color: var(--primary-dark);
+      font-weight: 700;
+    }
+
+    .hero-stat-label {
+      font-size: 0.85rem;
+      color: #8A6573;
+      letter-spacing: 1.5px;
+      font-weight: 500;
+    }
+
+    .hero-scroll {
+      position: absolute;
+      bottom: 2rem;
+      left: 50%;
+      transform: translateX(-50%);
+      color: rgba(120, 70, 85, 0.55);
+      font-size: 1.5rem;
+      animation: bounceDown 2.2s ease-in-out infinite;
+      cursor: pointer;
+      z-index: 2;
+      transition: var(--transition);
+    }
+
+    .hero-scroll:hover {
+      color: var(--primary-dark);
+      transform: translateX(-50%) scale(1.2);
+    }
+
+    @keyframes bounceDown {
+
+      0%,
+      100% {
+        transform: translateX(-50%) translateY(0);
+      }
+
+      50% {
+        transform: translateX(-50%) translateY(14px);
+      }
+    }
+
+    .section {
+      padding: 5.5rem 2rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    .section-alt {
+      background: var(--bg-alt);
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.4rem;
+      color: #5C2D3E;
+      text-align: center;
+      margin-bottom: 0.4rem;
+      letter-spacing: 1.5px;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      color: var(--accent-dark);
+      font-size: 0.9rem;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      margin-bottom: 3.5rem;
+      font-weight: 600;
+    }
+
+    .section-line {
+      width: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--primary-light), var(--accent), var(--primary-light));
+      margin: 0.8rem auto 3.5rem;
+      border-radius: 2px;
+      transition: width 1s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .section-line.visible {
+      width: 50px;
+    }
+
+    .about-intro {
+      max-width: 820px;
+      margin: 0 auto 3rem;
+      text-align: center;
+      color: var(--text-light);
+      font-size: 1rem;
+      line-height: 1.9;
+      padding: 0 1rem;
+    }
+
+    .fade-in {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .delay-1 {
+      transition-delay: 0.1s;
+    }
+
+    .delay-2 {
+      transition-delay: 0.2s;
+    }
+
+    .delay-3 {
+      transition-delay: 0.3s;
+    }
+
+    .delay-4 {
+      transition-delay: 0.4s;
+    }
+
+    .delay-5 {
+      transition-delay: 0.5s;
+    }
+
+    .delay-6 {
+      transition-delay: 0.6s;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.8rem;
+    }
+
+    .card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 2.2rem 2rem;
+      box-shadow: var(--shadow);
+      transition: var(--transition);
+      border: 1.5px solid var(--border);
+      position: relative;
+      overflow: hidden;
+      cursor: default;
+    }
+
+    .card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 5px;
+      height: 100%;
+      background: linear-gradient(180deg, var(--primary-light), var(--accent), var(--primary-dark));
+      opacity: 0;
+      transition: var(--transition);
+      border-radius: 0 3px 3px 0;
+    }
+
+    .card:hover {
+      box-shadow: var(--shadow-hover);
+      transform: translateY(-6px) scale(1.02);
+      border-color: var(--accent);
+    }
+
+    .card:hover::before {
+      opacity: 1;
+    }
+
+    .card-icon {
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #FBE4EA, #FAD5DF);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.35rem;
+      color: var(--primary-dark);
+      margin-bottom: 1.3rem;
+      transition: var(--transition);
+    }
+
+    .card:hover .card-icon {
+      transform: scale(1.1) rotate(-8deg);
+      box-shadow: 0 0 20px rgba(232, 160, 180, 0.4);
+    }
+
+    .card h3 {
+      font-size: 1.15rem;
+      color: #5C2D3E;
+      margin-bottom: 0.85rem;
+      font-weight: 700;
+    }
+
+    .card ul {
+      list-style: none;
+    }
+
+    .card ul li {
+      padding: 0.35rem 0;
+      padding-left: 1.4rem;
+      position: relative;
+      color: var(--text-light);
+      font-size: 0.95rem;
+      transition: var(--transition);
+      line-height: 1.6;
+    }
+
+    .card ul li:hover {
+      color: var(--primary-dark);
+      transform: translateX(4px);
+    }
+
+    .card ul li::before {
+      content: '✦';
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-size: 0.7rem;
+      top: 0.45rem;
+    }
+
+    .strengths-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .strength-card {
+      background: var(--white);
+      border-radius: 20px;
+      padding: 2.2rem 1.8rem;
+      box-shadow: var(--shadow);
+      border: 1.5px solid var(--border);
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .strength-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--accent);
+    }
+
+    .strength-emoji {
+      font-size: 2.8rem;
+      margin-bottom: 1.2rem;
+      line-height: 1;
+    }
+
+    .strength-card h3 {
+      font-size: 1.35rem;
+      color: #5C2D3E;
+      margin-bottom: 1rem;
+      font-weight: 700;
+    }
+
+    .strength-card p {
+      color: var(--text-light);
+      font-size: 0.95rem;
+      line-height: 1.8;
+      flex-grow: 1;
+    }
+
+    .strength-divider {
+      width: 100%;
+      height: 1px;
+      background: var(--border);
+      margin: 1.5rem 0 1rem;
+    }
+
+    .strength-highlight {
+      display: flex;
+      align-items: baseline;
+      gap: 0.5rem;
+    }
+
+    .strength-number {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.8rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      line-height: 1;
+    }
+
+    .strength-label {
+      color: var(--text-light);
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.5fr;
+      gap: 2.5rem;
+      align-items: start;
+    }
+
+    .radar-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 2rem 1.5rem;
+      box-shadow: var(--shadow);
+      border: 1.5px solid var(--border);
+      text-align: center;
+    }
+
+    .radar-card h4 {
+      color: #5C2D3E;
+      margin-bottom: 1rem;
+      font-size: 1.1rem;
+      font-weight: 600;
+    }
+
+    .radar-svg {
+      width: 100%;
+      max-width: 360px;
+      margin: 0 auto;
+    }
+
+    .radar-note {
+      margin-top: 1.2rem;
+      font-size: 0.82rem;
+      color: var(--text-light);
+      line-height: 1.6;
+    }
+
+    .progress-groups {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+    }
+
+    .progress-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 1.5rem 1.8rem;
+      box-shadow: var(--shadow);
+      border: 1.5px solid var(--border);
+      transition: var(--transition);
+    }
+
+    .progress-card:hover {
+      box-shadow: var(--shadow-hover);
+      transform: translateY(-4px);
+      border-color: var(--accent);
+    }
+
+    .progress-card h4 {
+      color: #5C2D3E;
+      margin-bottom: 1.2rem;
+      font-size: 1.05rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .progress-card h4 i {
+      color: var(--accent);
+      font-size: 1rem;
+    }
+
+    .progress-item {
+      margin-bottom: 1rem;
+    }
+
+    .progress-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .progress-label {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 0.5rem;
+      font-size: 0.9rem;
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .progress-bar {
+      width: 100%;
+      height: 8px;
+      background: #F5E6EA;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0;
+      background: linear-gradient(90deg, var(--primary-light), var(--accent), var(--primary-dark));
+      border-radius: 10px;
+      transition: width 1.5s cubic-bezier(0.22, 0.61, 0.36, 1);
+    }
+
+    .timeline-wrapper {
+      position: relative;
+      max-width: 900px;
+      margin: 0 auto;
+      padding-left: 60px;
+    }
+
+    .timeline-wrapper::before {
+      content: '';
+      position: absolute;
+      left: 20px;
+      top: 0;
+      bottom: 0;
+      width: 3px;
+      background: linear-gradient(180deg, var(--primary-light), var(--accent), var(--primary-dark));
+      border-radius: 2px;
+    }
+
+    .timeline-plane {
+      position: absolute;
+      left: 8px;
+      top: 0;
+      font-size: 1.8rem;
+      color: var(--primary-dark);
+      z-index: 10;
+      transform: rotate(90deg);
+      filter: drop-shadow(0 2px 8px rgba(200, 130, 150, 0.4));
+      transition: top 0.1s ease-out;
+    }
+
+    .book-wrapper {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1.5rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .book-container {
+      perspective: 1800px;
+      width: 100%;
+      max-width: 700px;
+      position: relative;
+    }
+
+    .book {
+      position: relative;
+      width: 100%;
+      min-height: 380px;
+      transform-style: preserve-3d;
+    }
+
+    .book-page {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: var(--white);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      border: 1.5px solid var(--border);
+      transform-origin: left center;
+      transform-style: preserve-3d;
+      transition: transform 0.9s cubic-bezier(0.645, 0.045, 0.355, 1), box-shadow 0.9s ease, opacity 0.3s ease;
+      backface-visibility: hidden;
+      opacity: 0;
+      z-index: 1;
+      overflow: hidden;
+      background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23f8d7e0' fill-opacity='0.15' fill-rule='evenodd'/%3E%3C/svg%3E");
+    }
+
+    .book-page.active {
+      opacity: 1;
+      z-index: 2;
+      box-shadow: var(--shadow-hover);
+    }
+
+    .book-page.flipped {
+      transform: rotateY(-180deg);
+      z-index: 3;
+      box-shadow: -8px 0 20px rgba(200, 130, 150, 0.15);
+    }
+
+    .page-inner {
+      padding: 3rem 3rem;
+      height: 100%;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .page-corner {
+      position: absolute;
+      bottom: 0;
+      right: 0;
+      width: 40px;
+      height: 40px;
+      background: linear-gradient(135deg, transparent 50%, var(--primary-light) 50%);
+      opacity: 0.4;
+      border-radius: 0 0 var(--radius) 0;
+      transition: var(--transition);
+    }
+
+    .book-page:hover .page-corner {
+      width: 50px;
+      height: 50px;
+      opacity: 0.6;
+    }
+
+    .experience-book-item {
+      position: relative;
+      padding-left: 1.5rem;
+      border-left: 3px solid var(--accent);
+    }
+
+    .book-date {
+      font-size: 0.85rem;
+      color: var(--accent-dark);
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      margin-bottom: 0.8rem;
+    }
+
+    .experience-book-item h3 {
+      font-size: 1.25rem;
+      color: #5C2D3E;
+      margin-bottom: 0.8rem;
+      font-weight: 700;
+    }
+
+    .experience-book-item p {
+      color: var(--text-light);
+      font-size: 0.95rem;
+      line-height: 1.8;
+    }
+
+    .book-icon {
+      position: absolute;
+      top: 2rem;
+      right: 2.5rem;
+      font-size: 2.2rem;
+      color: var(--primary-light);
+      opacity: 0.7;
+    }
+
+    .book-btn {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: var(--white);
+      border: 1.5px solid var(--border);
+      color: var(--primary-dark);
+      cursor: pointer;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      box-shadow: var(--shadow);
+      flex-shrink: 0;
+    }
+
+    .book-btn:hover:not(:disabled) {
+      background: var(--primary);
+      color: white;
+      transform: scale(1.1);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .book-btn:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
+    .book-page-indicator {
+      text-align: center;
+      margin-top: 1.5rem;
+      color: var(--text-light);
+      font-size: 0.85rem;
+      font-weight: 500;
+      letter-spacing: 1px;
+    }
+
+    .journey-section {
+      margin-top: 5rem;
+    }
+
+    .journey-section-title {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .journey-section-title h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem;
+      color: #5C2D3E;
+      margin-bottom: 0.5rem;
+    }
+
+    .journey-section-title p {
+      color: var(--accent-dark);
+      font-size: 0.85rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+
+    .journey-timeline {
+      position: relative;
+      padding: 1rem 0;
+    }
+
+    .journey-timeline::before {
+      content: '';
+      position: absolute;
+      left: 50%;
+      top: 0;
+      bottom: 0;
+      width: 3px;
+      background: linear-gradient(180deg, var(--primary-light), var(--accent), var(--primary-dark));
+      transform: translateX(-50%);
+      border-radius: 2px;
+    }
+
+    .journey-node {
+      position: relative;
+      margin-bottom: 5rem;
+      display: flex;
+      justify-content: center;
+    }
+
+    .journey-node:last-child {
+      margin-bottom: 0;
+    }
+
+    .journey-dot {
+      position: absolute;
+      left: 50%;
+      top: -10px;
+      transform: translateX(-50%);
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--white);
+      border: 4px solid var(--accent);
+      box-shadow: 0 0 0 6px rgba(232, 160, 180, 0.25);
+      z-index: 2;
+      transition: var(--transition);
+    }
+
+    .journey-node:hover .journey-dot {
+      background: var(--primary-dark);
+      border-color: var(--primary-dark);
+      transform: translateX(-50%) scale(1.2);
+      box-shadow: 0 0 20px rgba(212, 135, 154, 0.5);
+    }
+
+    .journey-content {
+      width: 92%;
+      max-width: 1050px;
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 2.5rem 2rem;
+      box-shadow: var(--shadow);
+      border: 1.5px solid var(--border);
+      position: relative;
+      transition: var(--transition);
+      margin-top: 1rem;
+    }
+
+    .journey-node:hover .journey-content {
+      box-shadow: var(--shadow-hover);
+      transform: translateY(-6px);
+      border-color: var(--accent);
+    }
+
+    .journey-title {
+      text-align: center;
+      margin-bottom: 1rem;
+    }
+
+    .journey-title h4 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem;
+      color: #5C2D3E;
+      margin-bottom: 0.3rem;
+    }
+
+    .journey-title .journey-date {
+      color: var(--accent-dark);
+      font-size: 0.8rem;
+      letter-spacing: 2px;
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+
+    .journey-desc {
+      text-align: center;
+      color: var(--text-light);
+      font-size: 0.95rem;
+      margin-bottom: 2rem;
+      line-height: 1.8;
+      max-width: 750px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .film-gallery {
+      position: relative;
+      overflow: hidden;
+      padding: 1.5rem 0;
+      mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+    }
+
+    .film-strip {
+      display: flex;
+      gap: 1.2rem;
+      animation: filmScroll 35s linear infinite;
+      width: max-content;
+    }
+
+    .film-gallery:hover .film-strip {
+      animation-play-state: paused;
+    }
+
+    @keyframes filmScroll {
+      0% {
+        transform: translateX(0);
+      }
+
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+
+    .film-item {
+      flex-shrink: 0;
+      width: 210px;
+      background: #2B1B22;
+      padding: 18px 10px;
+      border-radius: 4px;
+      position: relative;
+      transition: var(--transition);
+      box-shadow: 0 8px 20px rgba(43, 27, 34, 0.2);
+      animation: filmFloat 4s ease-in-out infinite;
+    }
+
+    .film-item:nth-child(even) {
+      animation-delay: -2s;
+    }
+
+    @keyframes filmFloat {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-6px);
+      }
+    }
+
+    .film-item::before,
+    .film-item::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      height: 8px;
+      background-image: radial-gradient(circle, #FFF5F7 3px, transparent 3px);
+      background-size: 16px 8px;
+      background-repeat: repeat-x;
+    }
+
+    .film-item::before {
+      top: 5px;
+    }
+
+    .film-item::after {
+      bottom: 5px;
+    }
+
+    .film-item:hover {
+      transform: translateY(-10px) rotate(-1.5deg) scale(1.03);
+      box-shadow: 0 15px 35px rgba(43, 27, 34, 0.3);
+      z-index: 2;
+    }
+
+    .film-item:nth-child(even):hover {
+      transform: translateY(-10px) rotate(1.5deg) scale(1.03);
+    }
+
+    .film-img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 2px;
+      display: block;
+      cursor: zoom-in;
+      transition: var(--transition);
+      filter: saturate(0.92) contrast(0.95);
+    }
+
+    .film-item:hover .film-img {
+      filter: saturate(1.1) contrast(1);
+    }
+
+    .film-caption {
+      text-align: center;
+      color: #F0D0D8;
+      font-size: 0.78rem;
+      margin-top: 10px;
+      letter-spacing: 0.5px;
+      line-height: 1.4;
+      padding: 0 4px;
+    }
+
+    .achievement-item {
+      position: relative;
+      margin-bottom: 2rem;
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 1.6rem 2rem;
+      box-shadow: var(--shadow);
+      border: 1.5px solid var(--border);
+      transition: var(--transition);
+      cursor: default;
+      background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23f8d7e0' fill-opacity='0.2' fill-rule='evenodd'/%3E%3C/svg%3E");
+    }
+
+    .achievement-item:hover {
+      box-shadow: var(--shadow-hover);
+      transform: translateX(8px) rotate(-0.5deg) scale(1.015);
+      border-color: var(--accent);
+    }
+
+    .achievement-item::before {
+      content: '';
+      position: absolute;
+      left: -48px;
+      top: 1.8rem;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: var(--white);
+      border: 3px solid var(--accent);
+      box-shadow: 0 0 0 4px rgba(232, 160, 180, 0.35);
+      z-index: 2;
+      transition: var(--transition);
+    }
+
+    .achievement-item:hover::before {
+      background: var(--primary-dark);
+      border-color: var(--primary-dark);
+      transform: scale(1.2);
+    }
+
+    .achievement-year {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      color: white;
+      padding: 0.3rem 1rem;
+      border-radius: 50px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      margin-bottom: 0.8rem;
+    }
+
+    .achievement-item h4 {
+      color: #5C2D3E;
+      font-size: 1.08rem;
+      margin-bottom: 0.5rem;
+      font-weight: 700;
+    }
+
+    .achievement-item p {
+      color: var(--text-light);
+      font-size: 0.9rem;
+      line-height: 1.7;
+    }
+
+    .achievement-image {
+      width: 100%;
+      max-width: 240px;
+      height: 120px;
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      margin-top: 1rem;
+      border: 1px solid var(--border);
+      transition: var(--transition);
+      cursor: zoom-in;
+    }
+
+    .achievement-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .achievement-item:hover .achievement-image {
+      transform: scale(1.03) rotate(0.8deg);
+      box-shadow: var(--shadow);
+    }
+
+    /* 作品集样式 */
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.8rem;
+    }
+
+    .portfolio-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      border: 1.5px solid var(--border);
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .portfolio-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--accent);
+    }
+
+    .portfolio-cover {
+      position: relative;
+      height: 180px;
+      overflow: hidden;
+    }
+
+    .portfolio-cover img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .portfolio-card:hover .portfolio-cover img {
+      transform: scale(1.08);
+    }
+
+    .portfolio-tag {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      background: rgba(184, 96, 122, 0.9);
+      color: white;
+      padding: 0.25rem 0.8rem;
+      border-radius: 20px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      backdrop-filter: blur(4px);
+    }
+
+    .portfolio-body {
+      padding: 1.5rem 1.8rem;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .portfolio-body h4 {
+      color: #5C2D3E;
+      font-size: 1.1rem;
+      margin-bottom: 0.6rem;
+      font-weight: 700;
+    }
+
+    .portfolio-body p {
+      color: var(--text-light);
+      font-size: 0.9rem;
+      line-height: 1.7;
+      flex-grow: 1;
+      margin-bottom: 1rem;
+    }
+
+    .portfolio-link {
+      color: var(--primary-dark);
+      font-weight: 600;
+      font-size: 0.9rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    .portfolio-link:hover {
+      color: var(--accent-dark);
+      gap: 0.8rem;
+    }
+
+    .lightbox-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.8);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      z-index: 3000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+
+    .lightbox-overlay.active {
+      display: flex;
+      animation: fadeIn 0.3s ease;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+      }
+
+      to {
+        opacity: 1;
+      }
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 1.5rem;
+      right: 1.5rem;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.15);
+      color: white;
+      border: none;
+      font-size: 1.4rem;
+      cursor: pointer;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .lightbox-close:hover {
+      background: rgba(255, 255, 255, 0.25);
+      transform: rotate(90deg);
+    }
+
+    .lightbox-image {
+      max-width: 90%;
+      max-height: 90vh;
+      border-radius: 12px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+      animation: zoomIn 0.35s cubic-bezier(0.22, 0.61, 0.36, 1);
+    }
+
+    @keyframes zoomIn {
+      from {
+        transform: scale(0.9);
+        opacity: 0;
+      }
+
+      to {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 2.5rem;
+      align-items: start;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1.2rem;
+      padding: 1.4rem 1.5rem;
+      background: var(--white);
+      border-radius: var(--radius-sm);
+      margin-bottom: 1.1rem;
+      box-shadow: var(--shadow);
+      border: 1.5px solid var(--border);
+      transition: var(--transition);
+      cursor: default;
+    }
+
+    .contact-item:hover {
+      box-shadow: var(--shadow-hover);
+      transform: translateY(-4px) scale(1.02);
+      border-color: var(--accent);
+    }
+
+    .contact-item i {
+      font-size: 1.3rem;
+      color: var(--accent);
+      margin-top: 0.25rem;
+      transition: var(--transition);
+    }
+
+    .contact-item:hover i {
+      transform: scale(1.2);
+      color: var(--primary-dark);
+    }
+
+    .contact-item strong {
+      display: block;
+      color: #5C2D3E;
+      margin-bottom: 0.2rem;
+      font-size: 0.95rem;
+    }
+
+    .contact-item span {
+      color: var(--text-light);
+      font-size: 0.9rem;
+    }
+
+    .contact-form {
+      background: var(--white);
+      padding: 2.2rem;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      border: 1.5px solid var(--border);
+      transition: var(--transition);
+    }
+
+    .contact-form:hover {
+      box-shadow: var(--shadow-hover);
+    }
+
+    .contact-form h3 {
+      color: #5C2D3E;
+      margin-bottom: 1.6rem;
+      font-size: 1.25rem;
+      font-family: 'Playfair Display', serif;
+    }
+
+    .form-group {
+      margin-bottom: 1.3rem;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 0.45rem;
+      font-weight: 600;
+      color: var(--text);
+      font-size: 0.9rem;
+      letter-spacing: 0.5px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 0.9rem 1.1rem;
+      border: 2px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-family: 'Noto Sans TC', sans-serif;
+      font-size: 0.95rem;
+      transition: var(--transition);
+      background: #FFFBFD;
+      resize: vertical;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+      background: var(--white);
+      box-shadow: 0 0 0 5px rgba(232, 160, 180, 0.1);
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.9rem 2.2rem;
+      background: linear-gradient(135deg, #D4879A, #C06A82);
+      color: var(--white);
+      border: none;
+      border-radius: 50px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      cursor: pointer;
+      letter-spacing: 1.5px;
+      transition: var(--transition);
+      font-family: 'Noto Sans TC', sans-serif;
+      text-decoration: none;
+      box-shadow: 0 4px 16px rgba(200, 120, 145, 0.3);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.2), transparent);
+      transition: var(--transition);
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 28px rgba(200, 120, 145, 0.45);
+    }
+
+    .btn:active {
+      transform: scale(0.96);
+    }
+
+    .back-to-top {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #D4879A, #C06A82);
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-size: 1.1rem;
+      box-shadow: 0 4px 16px rgba(200, 120, 145, 0.4);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(20px);
+      transition: var(--transition);
+      z-index: 999;
+    }
+
+    .back-to-top.show {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .back-to-top:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 24px rgba(200, 120, 145, 0.5);
+    }
+
+    footer {
+      background: linear-gradient(135deg, #D4879A, #B8607A);
+      color: rgba(255, 255, 255, 0.9);
+      text-align: center;
+      padding: 2.5rem 2rem;
+      font-size: 0.9rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    footer a {
+      color: #FFF;
+      text-decoration: underline;
+      transition: var(--transition);
+    }
+
+    footer a:hover {
+      color: #FFEBEF;
+    }
+
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(60, 20, 35, 0.55);
+      z-index: 2000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+    }
+
+    .modal-overlay.active {
+      display: flex;
+    }
+
+    .modal {
+      background: var(--white);
+      border-radius: 20px;
+      padding: 2.8rem 2.2rem;
+      max-width: 480px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 25px 70px rgba(180, 100, 130, 0.35);
+      position: relative;
+      animation: modalIn 0.4s cubic-bezier(0.22, 0.61, 0.36, 1);
+      border: 2px solid var(--border);
+    }
+
+    @keyframes modalIn {
+      from {
+        opacity: 0;
+        transform: translateY(40px) scale(0.9);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 1rem;
+      right: 1.2rem;
+      font-size: 1.4rem;
+      color: #AA8895;
+      cursor: pointer;
+      background: none;
+      border: none;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition);
+    }
+
+    .modal-close:hover {
+      background: rgba(232, 160, 180, 0.15);
+      color: var(--primary-dark);
+      transform: rotate(90deg);
+    }
+
+    .modal-icon {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #FBE4EA, #FAD5DF);
+      margin: 0 auto 1.2rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.5rem;
+      color: var(--primary-dark);
+      animation: floatAvatar 3.5s ease-in-out infinite;
+    }
+
+    .modal h3 {
+      color: #5C2D3E;
+      margin-bottom: 0.6rem;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem;
+    }
+
+    .modal p {
+      color: var(--text-light);
+      margin-bottom: 1.2rem;
+      font-size: 0.9rem;
+    }
+
+    @media print {
+
+      .snowflakes-container,
+      .navbar,
+      .back-to-top,
+      .lang-btn,
+      .pdf-btn,
+      .hamburger,
+      .hero-scroll,
+      .timeline-plane,
+      .contact-form,
+      .book-btn,
+      .custom-cursor,
+      .film-gallery,
+      .portfolio-cover {
+        display: none !important;
+      }
+
+      .section {
+        padding: 1.5rem 0;
+        page-break-inside: avoid;
+      }
+
+      body {
+        background: white;
+        color: #333;
+      }
+
+      .hero {
+        min-height: auto;
+        padding: 2rem 0;
+        background: white;
+      }
+
+      .card,
+      .achievement-item,
+      .book-page,
+      .journey-content,
+      .portfolio-card {
+        box-shadow: none;
+        border: 1px solid #ddd;
+        break-inside: avoid;
+      }
+
+      .achievement-image {
+        max-height: 100px;
+      }
+
+      .book-page {
+        position: relative;
+        opacity: 1 !important;
+        transform: none !important;
+        margin-bottom: 1.5rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+
+      .snowflake {
+        display: none;
+      }
+
+      .film-strip {
+        animation: none;
+      }
+
+      .film-item {
+        animation: none;
+      }
+
+      .custom-cursor {
+        display: none;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h1 {
+        font-size: 2.6rem;
+      }
+
+      .hero-stats {
+        gap: 1rem;
+      }
+
+      .journey-timeline::before {
+        left: 20px;
+      }
+
+      .journey-dot {
+        left: 20px;
+      }
+
+      .journey-content {
+        width: calc(100% - 40px);
+        margin-left: 40px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        position: fixed;
+        top: 72px;
+        left: -100%;
+        width: 100%;
+        height: calc(100vh - 72px);
+        background: rgba(255, 255, 255, 0.97);
+        backdrop-filter: blur(20px);
+        flex-direction: column;
+        padding: 2rem;
+        gap: 0.5rem;
+        transition: var(--transition);
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+        z-index: 999;
+      }
+
+      .nav-links.active {
+        left: 0;
+      }
+
+      .nav-links a {
+        display: block;
+        padding: 0.85rem 1rem;
+        font-size: 1.05rem;
+        text-align: center;
+      }
+
+      .hamburger {
+        display: block;
+      }
+
+      .hero h1 {
+        font-size: 2.2rem;
+      }
+
+      .section {
+        padding: 3.5rem 1.2rem;
+      }
+
+      .section-title {
+        font-size: 1.8rem;
+      }
+
+      .card-grid,
+      .strengths-grid,
+      .portfolio-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .progress-groups {
+        grid-template-columns: 1fr;
+      }
+
+      .timeline-wrapper {
+        padding-left: 45px;
+      }
+
+      .timeline-wrapper::before {
+        left: 12px;
+      }
+
+      .timeline-plane {
+        left: 0;
+        font-size: 1.5rem;
+      }
+
+      .achievement-item::before {
+        left: -39px;
+      }
+
+      .achievement-image {
+        max-width: 100%;
+        height: 140px;
+      }
+
+      .nav-actions .pdf-btn {
+        display: none;
+      }
+
+      .book-wrapper {
+        gap: 0.8rem;
+      }
+
+      .page-inner {
+        padding: 2rem 1.8rem;
+      }
+
+      .book {
+        min-height: 420px;
+      }
+
+      .book-btn {
+        width: 40px;
+        height: 40px;
+        font-size: 0.9rem;
+      }
+
+      .custom-cursor {
+        display: none;
+      }
+
+      .film-item {
+        width: 180px;
+      }
+
+      .film-img {
+        height: 130px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .nav-logo {
+        font-size: 1.6rem;
+      }
+
+      .hero h1 {
+        font-size: 1.8rem;
+      }
+
+      .hero-avatar {
+        width: 110px;
+        height: 110px;
+      }
+
+      .hero-stats {
+        flex-direction: column;
+        gap: 0.7rem;
+      }
+
+      .section-title {
+        font-size: 1.5rem;
+      }
+
+      .card {
+        padding: 1.5rem;
+      }
+
+      .contact-form {
+        padding: 1.5rem;
+      }
+
+      .lightbox-close {
+        top: 1rem;
+        right: 1rem;
+      }
+
+      .book-wrapper {
+        flex-direction: column;
+      }
+
+      .book-btn {
+        order: 2;
+      }
+
+      .book-container {
+        order: 1;
+      }
+
+      .prev-btn,
+      .next-btn {
+        margin: 0 1rem;
+      }
+
+      .journey-content {
+        padding: 1.8rem 1.2rem;
+      }
+
+      .film-item {
+        width: 160px;
+      }
+
+      .film-img {
+        height: 110px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="custom-cursor" id="customCursor"></div>
+
+  <div class="snowflakes-container" id="snowflakesContainer"></div>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-progress" id="navProgress"></div>
+    <div class="container">
+      <a href="#home" class="nav-logo">✨ Kelly</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <i class="fas fa-bars"></i>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active i18n" data-en="Home" data-zh="首頁">Home</a></li>
+        <li><a href="#about" class="i18n" data-en="About" data-zh="關於">About</a></li>
+        <li><a href="#strengths" class="i18n" data-en="Strengths" data-zh="優勢">Strengths</a></li>
+        <li><a href="#skills" class="i18n" data-en="Skills" data-zh="技能">Skills</a></li>
+        <li><a href="#experience" class="i18n" data-en="Experience" data-zh="經歷">Experience</a></li>
+        <li><a href="#achievements" class="i18n" data-en="Achievements" data-zh="成就">Achievements</a></li>
+        <li><a href="#portfolio" class="i18n" data-en="Portfolio" data-zh="作品集">Portfolio</a></li>
+        <li><a href="#contact" class="i18n" data-en="Contact" data-zh="聯繫">Contact</a></li>
+      </ul>
+      <div class="nav        <button class=" lang-btn" id="langBtn">中 / EN</button>
+        <button class="pdf-btn" onclick="window.print()">
+          <i class="fas fa-file-pdf"></i> PDF
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 首屏 -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-avatar fade-in delay-1">
+        <img src="https://i.postimg.cc/RFtDpWss/wei-xin-tu-pian-20260625010646-356-6.jpg" alt="HU KEI LAM" onerror="this.style.display='none'">
+      </div>
+
+      <div class="hero-badge fade-in delay-2 i18n" data-en="🌸 UNIVERSITY LAW APPLICATION 🌸" data-zh="🌸 法學大學申請履歷 🌸">🌸 Personal Curriculum Vitae 🌸</div>
+      <h1 class="fade-in delay-3 i18n" data-en="HU KEI LAM" data-zh="胡琦琳">HU KEI LAM</h1>
+      <p class="hero-name-sub fade-in delay-35">Kelly</p>
+      <h2 class="fade-in delay-4 i18n" data-en="Aspiring Law Student · Violinist · Research & Writing Enthusiast" data-zh="法學方向申請者 · 小提琴學習者 · 研究與寫作愛好者">Aspiring Law Student · Violinist · Research & Writing Enthusiast</h2>
+      <p class="fade-in delay-5 i18n" data-en="Passionate about legal studies and dedicated to pursuing a law degree. Developed rigorous logical thinking, public argumentation and document drafting skills through Model UN, diplomatic knowledge contests and multiple research reports. Gained team management, communication and social responsibility through student leadership, community service and orchestra concertmaster experience. Currently preparing for IELTS to lay a solid foundation for further legal studies." data-zh="熱衷法學研究，立志攻讀法學學位。透過模擬聯合國、外交知識競賽與多份研究報告，培養嚴謹的邏輯思辨、公開論證與文書撰寫能力。透過學生領袖、社區服務與樂團首席工作，累積團隊管理、溝通協調與社會責任感。現正備考雅思，為法學深造扎實基礎。" style="color: #7A5563; font-size: 0.95rem; max-width: 620px; margin: 0 auto; line-height: 1.9;">
+        Passionate about legal studies and dedicated to pursuing a law degree. Developed rigorous logical thinking, public argumentation and document drafting skills through Model UN, diplomatic knowledge contests and multiple research reports. Gained team management, communication and social responsibility through student leadership, community service and orchestra concertmaster experience. Currently preparing for IELTS to lay a solid foundation for further legal studies.
+      </p>
+      <div class="hero-stats fade-in delay-6">
+        <div class="hero-stat">
+          <div class="hero-stat-number">28+</div>
+          <div class="hero-stat-label i18n" data-en="Awards & Certificates" data-zh="獎項與證書">Awards & Certificates</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-number">3 Yrs</div>
+          <div class="hero-stat-label i18n" data-en="Orchestra Concertmaster" data-zh="樂團首席經驗">Orchestra Concertmaster</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-number">6+</div>
+          <div class="hero-stat-label i18n" data-en="Research Works" data-zh="研究作品">Research Works</div>
+        </div>
+      </div>
+      <a href="#about" class="btn fade-in delay-6" style="margin-top: 2rem; display: inline-block;">
+        <span class="i18n" data-en="Learn More" data-zh="了解更多">Learn More</span>
+        <i class="fas fa-arrow-down" style="margin-left: 0.5rem;"></i>
+      </a>
+    </div>
+    <div class="hero-scroll" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- 關於我 -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title fade-in delay-1 i18n" data-en="About Me" data-zh="關於我">About Me</h2>
+      <div class="section-line fade-in delay-2"></div>
+      <p class="section-subtitle fade-in delay-3 i18n" data-en="WHO I AM" data-zh="個人簡介">WHO I AM</p>
+
+      <p class="about-intro fade-in delay-4 i18n" data-en="A well-rounded student with strengths in humanities, logical thinking and artistic accomplishment. With a clear goal of studying law, I have systematically built core competencies in legal research through diplomatic events, Model UN forums and academic writing competitions. Three years of orchestra concertmaster experience has cultivated my sense of responsibility and team coordination; student leadership and volunteer service have shaped my humanistic care and social awareness. I am good at integrating multi-disciplinary thinking and am committed to growing into a legal professional with both professional competence and humanistic values." data-zh="全面發展的人文方向學生，兼具邏輯思辨能力與藝術素養。以法學深造為明確目標，透過外交活動、模擬聯合國論壇與學術寫作比賽，系統性搭建法學研究核心能力。三年弦樂團首席經歷培養責任心與團隊協調力；學生領袖與志願服務塑造人文關懷與社會視野。善於融合跨領域思維，立志成長為兼具專業高度與人文溫度的法律從業者。">
+        A well-rounded student with strengths in humanities, logical thinking and artistic accomplishment. With a clear goal of studying law, I have systematically built core competencies in legal research through diplomatic events, Model UN forums and academic writing competitions. Three years of orchestra concertmaster experience has cultivated my sense of responsibility and team coordination; student leadership and volunteer service have shaped my humanistic care and social awareness. I am good at integrating multi-disciplinary thinking and am committed to growing into a legal professional with both professional competence and humanistic values.
+      </p>
+
+      <div class="card-grid">
+        <div class="card fade-in delay-4">
+          <div class="card-icon"><i class="fas fa-user"></i></div>
+          <h3 class="i18n" data-en="Personal Information" data-zh="個人資訊">Personal Information</h3>
+          <ul>
+            <li><strong class="i18n" data-en="Full Name:" data-zh="姓名：">Full Name:</strong> HU KEI LAM (Kelly)</li>
+            <li><strong class="i18n" data-en="Address:" data-zh="地址：">Address:</strong> TRAVESSA DA CONCÓRDIA NO.97, EDF KA IENG GARDEN BL.5 3/P, MACAU</li>
+            <li><strong class="i18n" data-en="Email:" data-zh="郵箱：">Email:</strong> hhulu0397@gmail.com</li>
+            <li><strong class="i18n" data-en="Phone:" data-zh="電話：">Phone:</strong> (+853) 6829 6332</li>
+            <li><strong class="i18n" data-en="Education:" data-zh="教育背景：">Education:</strong> St. Joseph Diocesan College No.5 (Expected Graduation: July 2027)</li>
+            <li><strong class="i18n" data-en="Target Major:" data-zh="申請方向：">Target Major:</strong> <span class="i18n" data-en="Law" data-zh="法學">Law</span></li>
+          </ul>
+        </div>
+
+        <div class="card fade-in delay-5">
+          <div class="card-icon"><i class="fas fa-language"></i></div>
+          <h3 class="i18n" data-en="Language Proficiency" data-zh="語言能力">Language Proficiency</h3>
+          <ul>
+            <li><strong>Cantonese:</strong> <span class="i18n" data-en="Native" data-zh="母語">Native</span></li>
+            <li><strong>Mandarin:</strong> <span class="i18n" data-en="Fluent" data-zh="流利">Fluent</span></li>
+            <li><strong>English:</strong> <span class="i18n" data-en="Intermediate (IELTS in preparation)" data-zh="中級（備考雅思中）">Intermediate (IELTS in preparation)</span></li>
+            <li><strong>Portuguese:</strong> <span class="i18n" data-en="Intermediate" data-zh="中等水平">Intermediate</span></li>
+            <li><strong>Korean:</strong> <span class="i18n" data-en="Basic Level" data-zh="基礎級">Basic Level</span></li>
+          </ul>
+        </div>
+
+        <div class="card fade-in delay-6">
+          <div class="card-icon"><i class="fas fa-bullseye"></i></div>
+          <h3 class="i18n" data-en="Career Aspiration" data-zh="升學與志向">Career Aspiration</h3>
+          <ul>
+            <li class="i18n" data-en="⚖️ Aspiring to study law, focus on legal research and practice" data-zh="⚖️ 立志攻讀法學，深耕法律研究與實務">⚖️ Aspiring to study law, focus on legal research and practice</li>
+            <li class="i18n" data-en="📝 Cultivate legal writing and logical argumentation ability" data-zh="📝 持續培養法律文書寫作與邏輯論證能力">📝 Cultivate legal writing and logical argumentation ability</li>
+            <li class="i18n" data-en="🌏 Develop international perspective through cross-cultural exchanges" data-zh="🌏 透過跨文化交流拓展國際法視野">🌏 Develop international perspective through cross-cultural exchanges</li>
+            <li class="i18n" data-en="💡 Combine humanities care with legal professionalism" data-zh="💡 將人文關懷融入法律專業發展">💡 Combine humanities care with legal professionalism</li>
+            <li class="i18n" data-en="📚 Currently preparing for IELTS language test" data-zh="📚 現正積極備考雅思語言考試">📚 Currently preparing for IELTS language test</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 核心優勢 -->
+  <section class="section section-alt" id="strengths">
+    <div class="container">
+      <h2 class="section-title fade-in delay-1 i18n" data-en="Core Strengths" data-zh="核心優勢">Core Strengths</h2>
+      <div class="section-line fade-in delay-2"></div>
+      <p class="section-subtitle fade-in delay-3 i18n" data-en="WHAT I EXCEL AT" data-zh="個人專長">WHAT I EXCEL AT</p>
+
+      <div class="strengths-grid">
+        <div class="strength-card fade-in delay-4">
+          <div class="strength-emoji">⚖️</div>
+          <h3 class="i18n" data-en="Logical Argumentation" data-zh="邏輯論證">Logical Argumentation</h3>
+          <p class="i18n" data-en="Trained through diplomatic contests and Model UN debates. Skilled in constructing rigorous arguments, organizing evidence and delivering persuasive speeches, laying a solid foundation for legal reasoning." data-zh="透過外交競賽與模聯辯論系統訓練，擅長搭建嚴謹論點、組織論據、進行有說服力的公開發言，為法律推理扎實基礎。">
+            Trained through diplomatic contests and Model UN debates. Skilled in constructing rigorous arguments, organizing evidence and delivering persuasive speeches, laying a solid foundation for legal reasoning.
+          </p>
+          <div class="strength-divider"></div>
+          <div class="strength-highlight">
+            <span class="strength-number">1st</span>
+            <span class="strength-label i18n" data-en="Diplomatic Contest" data-zh="外交競賽">Diplomatic Contest</span>
+          </div>
+        </div>
+
+        <div class="strength-card fade-in delay-5">
+          <div class="strength-emoji">✍️</div>
+          <h3 class="i18n" data-en="Academic Research Writing" data-zh="學術研究寫作">Academic Research Writing</h3>
+          <p class="i18n" data-en="Award-winning writing ability with multiple research reports on history, society and biology. Experienced in literature review, data analysis and standardized academic paper formatting." data-zh="多次獲獎的寫作能力，完成歷史、社會、生物等多領域研究報告，具備文獻梳理、數據分析與規範化學術寫作經驗。">
+            Award-winning writing ability with multiple research reports on history, society and biology. Experienced in literature review, data analysis and standardized academic paper formatting.
+          </p>
+          <div class="strength-divider"></div>
+          <div class="strength-highlight">
+            <span class="strength-number">6+</span>
+            <span class="strength-label i18n" data-en="Research Works" data-zh="份研究作品">Research Works</span>
+          </div>
+        </div>
+
+        <div class="strength-card fade-in delay-6">
+          <div class="strength-emoji">🎻</div>
+          <h3 class="i18n" data-en="Leadership & Execution" data-zh="領導與執行力">Leadership & Execution</h3>
+          <p class="i18n" data-en="Three consecutive years as orchestra concertmaster, plus student leader and intern tour leader experience. Proven ability in team coordination, activity organization and on-site problem solving." data-zh="連續三年擔任樂團首席，加上學生領袖與實習領隊經歷，具備成熟的團隊協調、活動組織與現場應變能力。">
+            Three consecutive years as orchestra concertmaster, plus student leader and intern tour leader experience. Proven ability in team coordination, activity organization and on-site problem solving.
+          </p>
+          <div class="strength-divider"></div>
+          <div class="strength-highlight">
+            <span class="strength-number">3</span>
+            <span class="strength-label i18n" data-en="Years Concertmaster" data-zh="年首席經驗">Years Concertmaster</span>
+          </div>
+        </div>
+
+        <div class="strength-card fade-in delay-4">
+          <div class="strength-emoji">🌏</div>
+          <h3 class="i18n" data-en="Global & Social Vision" data-zh="國際與社會視野">Global & Social Vision</h3>
+          <p class="i18n" data-en="Rich experience in exchange programs, study tours and community volunteer services. Possesses cross-cultural communication competence and humanistic care, with a broad perspective on social issues." data-zh="豐富的交流項目、研學旅行與社區志願服務經歷，具備跨文化溝通能力與人文關懷，對社會議題有寬廣的觀察視角。">
+            Rich experience in exchange programs, study tours and community volunteer services. Possesses cross-cultural communication competence and humanistic care, with a broad perspective on social issues.
+          </p>
+          <div class="strength-divider"></div>
+          <div class="strength-highlight">
+            <span class="strength-number">8+</span>
+            <span class="strength-label i18n" data-en="Exchange Programs" data-zh="項交流活動">Exchange Programs</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 技能與能力 -->
+  <section class="section" id="skills">
+    <div class="container">
+      <h2 class="section-title fade-in delay-1 i18n" data-en="Skills & Abilities" data-zh="技能與能力">Skills & Abilities</h2>
+      <div class="section-line fade-in delay-2"></div>
+      <p class="section-subtitle fade-in delay-3 i18n" data-en="COMPETENCY MATRIX" data-zh="能力矩陣">COMPETENCY MATRIX</p>
+
+      <div class="skills-grid">
+        <div class="radar-card fade-in delay-4">
+          <h4 class="i18n" data-en="Six-Dimension Radar" data-zh="六維能力雷達圖">Six-Dimension Radar</h4>
+          <!-- 調整 viewBox 確保文字完整顯示 -->
+          <svg class="radar-svg" viewBox="0 0 380 340">
+            <polygon points="190,30 315,95 315,245 190,310 65,245 65,95" fill="none" stroke="#F0D0D8" stroke-width="1.5" />
+            <polygon points="190,70 270,116 270,224 190,270 110,224 110,116" fill="none" stroke="#F0D0D8" stroke-width="1" />
+            <polygon points="190,110 235,137 235,203 190,230 145,203 145,137" fill="none" stroke="#F0D0D8" stroke-width="1" />
+            <polygon points="190,150 212.5,163 212.5,177 190,190 167.5,177 167.5,163" fill="none" stroke="#F0D0D8" stroke-width="1" />
+
+            <line x1="190" y1="30" x2="190" y2="310" stroke="#F0D0D8" stroke-width="1" />
+            <line x1="65" y1="95" x2="315" y2="245" stroke="#F0D0D8" stroke-width="1" />
+            <line x1="65" y1="245" x2="315" y2="95" stroke="#F0D0D8" stroke-width="1" />
+
+            <polygon points="190,50 297,106 290,234 190,290 90,234 83,106" fill="rgba(232, 160, 180, 0.25)" stroke="#D4879A" stroke-width="2" />
+            <circle cx="190" cy="50" r="5" fill="#B8607A" stroke="white" stroke-width="2" />
+            <circle cx="297" cy="106" r="5" fill="#B8607A" stroke="white" stroke-width="2" />
+            <circle cx="290" cy="234" r="5" fill="#B8607A" stroke="white" stroke-width="2" />
+            <circle cx="190" cy="290" r="5" fill="#B8607A" stroke="white" stroke-width="2" />
+            <circle cx="90" cy="234" r="5" fill="#B8607A" stroke="white" stroke-width="2" />
+            <circle cx="83" cy="106" r="5" fill="#B8607A" stroke="white" stroke-width="2" />
+
+            <!-- 文字位置外移，確保完整顯示 -->
+            <text x="190" y="18" text-anchor="middle" fill="#5C2D3E" font-size="12" font-weight="500" class="i18n" data-en="Language" data-zh="語言">Language</text>
+            <text x="345" y="100" text-anchor="start" fill="#5C2D3E" font-size="12" font-weight="500" class="i18n" data-en="Music" data-zh="音樂">Music</text>
+            <text x="345" y="250" text-anchor="start" fill="#5C2D3E" font-size="12" font-weight="500" class="i18n" data-en="Writing" data-zh="寫作">Writing</text>
+            <text x="190" y="332" text-anchor="middle" fill="#5C2D3E" font-size="12" font-weight="500" class="i18n" data-en="Critical Thinking" data-zh="思辨能力">Critical Thinking</text>
+            <text x="35" y="250" text-anchor="end" fill="#5C2D3E" font-size="12" font-weight="500" class="i18n" data-en="Leadership" data-zh="領導力">Leadership</text>
+            <text x="35" y="100" text-anchor="end" fill="#5C2D3E" font-size="12" font-weight="500" class="i18n" data-en="Cultural Exchange" data-zh="文化交流">Cultural Exchange</text>
+          </svg>
+          <p class="radar-note i18n" data-en="Six-dimension competency assessment&lt;br&gt;Based on certificates, competition results &amp; practical experience" data-zh="六維能力綜合評估&lt;br&gt;基於證書、競賽成績與實踐經歷">
+            Six-dimension competency assessment<br>
+            Based on certificates, competition results & practical experience
+          </p>
+        </div>
+
+        <div class="progress-groups">
+          <div class="progress-card fade-in delay-4">
+            <h4><i class="fas fa-comments"></i> <span class="i18n" data-en="Language Skills" data-zh="語言技能">Language Skills</span></h4>
+            <div class="progress-item">
+              <div class="progress-label">
+                <span class="i18n" data-en="Cantonese" data-zh="粵語">Cantonese</span>
+                <span>98%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" data-width="98"></div>
+              </div>
+            </div>
+            <div class="progress-item">
+              <div class="progress-label">
+                <span class="i18n" data-en="Mandarin" data-zh="普通話">Mandarin</span>
+                <span>92%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" data-width="92"></div>
+              </div>
+            </div>
+            <div class="progress-item">
+              <div class="progress-label">
+                <span class="i18n" data-en="English" data-zh="英語">English</span>
+                <span>72%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" data-width="72"></div>
+              </div>
+            </div>
+            <div class="progress-item">
+              <div class="progress-label">
+                <span class="i18n" data-en="Portuguese" data-zh="葡語">Portuguese</span>
+                <span>55%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" data-width="55"></div>
+              </div>
+            </div>
+            <div class="progress-item">
+              <div class="progress-label">
+                <span class="i18n" data-en="Korean" data-zh="韓語">Korean</span>
+                <span>35%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" data-width="35"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="progress-card fade-in delay-5">
+            <h4><i class="fas fa-music"></i> <span class="i18n" data-en="Musical Skills" data-zh="音樂技能">Musical Skills</span></h4>
+            <div class="progress-item">
+              <div class="progress-label">
+                <span class="i18n" data-en="Violin Performance" data-zh="小提琴演奏">Violin Performance</span>
+                <span>85%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" data-width="85"></div>
+              </div>
+            </div>
+            <div class="progress-item">
+              <div class="progress-label">
+                <span class="i18n" data-en="Music Theory" data-zh="樂理知識">Music Theory</span>
+                <span>82%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" data-width="82"></div>
+              </div>
+            </div>
+            <div class="progress-item">
+              <div class="progress-label">
+                <span class="i18n" data-en="Chorus & Vocal" data-zh="合唱與聲樂">Chorus & Vocal</span>
+                <span>75%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" data-width="75"></div>
+              </div>
+            </div>
+            <div class="progress-item">
+              <div class="progress-label">
+                <span class="i18n" data-en="Orchestra Leadership" data-zh="樂團領導">Orchestra Leadership</span>
+                <span>78%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" data-width="78"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="progress-card fade-in delay-6">
+            <h4><i class="fas fa-book-open"></i> <span class="i18n" data-en="Academic Ability" data-zh="學術能力">Academic Ability</span></h4>
+            <div class="progress-item">
+              <div class="progress-label">
+                <span class="i18n" data-en="Chinese Writing" data-zh="中文寫作">Chinese Writing</span>
+                <span>88%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" data-width="88"></div>
+              </div>
+            </div>
+            <div class="progress-item">
+              <div class="progress-label">
+                <span class="i18n" data-en="Research Analysis" data-zh="研究分析">Research Analysis</span>
+                <span>80%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" data-width="80"></div>
+              </div>
+            </div>
+            <div class="progress-item">
+              <div class="progress-label">
+                <span class="i18n" data-en="Logical Thinking" data-zh="邏輯思維">Logical Thinking</span>
+                <span>85%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" data-width="85"></div>
+              </div>
+            </div>
+            <div class="progress-item">
+              <div class="progress-label">
+                <span class="i18n" data-en="Microsoft Office" data-zh="辦公軟件">Microsoft Office</span>
+                <span>82%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" data-width="82"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="progress-card fade-in delay-4">
+            <h4><i class="fas fa-star"></i> <span class="i18n" data-en="Soft Skills" data-zh="綜合軟技能">Soft Skills</span></h4>
+            <div class="progress-item">
+              <div class="progress-label">
+                <span class="i18n" data-en="Team Leadership" data-zh="團隊領導">Team Leadership</span>
+                <span>82%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" data-width="82"></div>
+              </div>
+            </div>
+            <div class="progress-item">
+              <div class="progress-label">
+                <span class="i18n" data-en="Communication" data-zh="溝通表達">Communication</span>
+                <span>86%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" data-width="86"></div>
+              </div>
+            </div>
+            <div class="progress-item">
+              <div class="progress-label">
+                <span class="i18n" data-en="Time Management" data-zh="時間管理">Time Management</span>
+                <span>80%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" data-width="80"></div>
+              </div>
+            </div>
+            <div class="progress-item">
+              <div class="progress-label">
+                <span class="i18n" data-en="Cross-cultural Competence" data-zh="跨文化能力">Cross-cultural Competence</span>
+                <span>78%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" data-width="78"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 經歷與活動 -->
+  <section class="section section-alt" id="experience">
+    <div class="container">
+      <h2 class="section-title fade-in delay-1 i18n" data-en="Experience & Activities" data-zh="經歷與活動">Experience & Activities</h2>
+      <div class="section-line fade-in delay-2"></div>
+      <p class="section-subtitle fade-in delay-3 i18n" data-en="EXPERIENCE" data-zh="實踐經歷">EXPERIENCE</p>
+
+      <div class="book-wrapper fade-in delay-4">
+        <button class="book-btn prev-btn" id="prevPage" disabled>
+          <i class="fas fa-chevron-left"></i>
+        </button>
+
+        <div class="book-container">
+          <div class="book" id="book">
+            <div class="book-page active" data-page="0">
+              <div class="page-inner">
+                <div class="book-icon"><i class="fas fa-gavel"></i></div>
+                <div class="experience-book-item">
+                  <div class="book-date">Feb 2026</div>
+                  <h3 class="i18n" data-en="University of Macau Faculty of Law &quot;Law Student for a Day&quot;" data-zh="澳門大學法學院「法律體驗日」">University of Macau Faculty of Law "Law Student for a Day"</h3>
+                  <p class="i18n" data-en="Participated in the immersive law experience program, observed legal teaching and case discussion, gained first-hand insight into legal education and professional practice." data-zh="參與沉浸式法學體驗項目，旁聽法學教學與案例研討，近距離了解法學教育與律師實務工作。">Participated in the immersive law experience program, observed legal teaching and case discussion, gained first-hand insight into legal education and professional practice.</p>
+                </div>
+                <div class="page-corner"></div>
+              </div>
+            </div>
+
+            <div class="book-page" data-page="1">
+              <div class="page-inner">
+                <div class="book-icon"><i class="fas fa-university"></i></div>
+                <div class="experience-book-item">
+                  <div class="book-date">Dec 2025</div>
+                  <h3 class="i18n" data-en="Model United Nations, School of the Nations" data-zh="聯國學校模擬聯合國">Model United Nations, School of the Nations</h3>
+                  <p class="i18n" data-en="Delegate of UN Women Committee, representing Egypt. Participated in plenary debates, bloc negotiations and resolution drafting, greatly enhanced diplomatic etiquette and public speaking skills." data-zh="擔任聯合國婦女委員會埃及代表，參與全體辯論、集團談判與決議草案撰寫，大幅提升外交禮儀與公開演講能力。">Delegate of UN Women Committee, representing Egypt. Participated in plenary debates, bloc negotiations and resolution drafting, greatly enhanced diplomatic etiquette and public speaking skills.</p>
+                </div>
+                <div class="page-corner"></div>
+              </div>
+            </div>
+
+            <div class="book-page" data-page="2">
+              <div class="page-inner">
+                <div class="book-icon"><i class="fas fa-microphone-alt"></i></div>
+                <div class="experience-book-item">
+                  <div class="book-date">2025-2026</div>
+                  <h3 class="i18n" data-en="School Chorus Member" data-zh="校合唱團成員">School Chorus Member</h3>
+                  <p class="i18n" data-en="Active member of the school chorus, participated in inter-school singing competitions, Xian Xinghai Chorus Finals and campus concerts. Cultivated teamwork and artistic expression ability." data-zh="校合唱團活躍成員，參與校際歌唱比賽、冼星海合唱大賽總決賽與校內音樂會，培養團隊配合與藝術表現力。">Active member of the school chorus, participated in inter-school singing competitions, Xian Xinghai Chorus Finals and campus concerts. Cultivated teamwork and artistic expression ability.</p>
+                </div>
+                <div class="page-corner"></div>
+              </div>
+            </div>
+
+            <div class="book-page" data-page="3">
+              <div class="page-inner">
+                <div class="book-icon"><i class="fas fa-user-tie"></i></div>
+                <div class="experience-book-item">
+                  <div class="book-date">Mar 2025</div>
+                  <h3 class="i18n" data-en="Intern Tour Leader, Panda Travel Macau" data-zh="澳門熊貓旅行社實習領隊">Intern Tour Leader, Panda Travel Macau</h3>
+                  <p class="i18n" data-en="Led student study tour group to Qingdao, developed on-site coordination, emergency response and cross-group communication skills." data-zh="帶領學生研學團前往青島，培養現場協調、應急處理與跨團隊溝通能力。">Led student study tour group to Qingdao, developed on-site coordination, emergency response and cross-group communication skills.</p>
+                </div>
+                <div class="page-corner"></div>
+              </div>
+            </div>
+
+            <div class="book-page" data-page="4">
+              <div class="page-inner">
+                <div class="book-icon"><i class="fas fa-hands-helping"></i></div>
+                <div class="experience-book-item">
+                  <div class="book-date">2024</div>
+                  <h3 class="i18n" data-en="Student Leader & Recycling Team" data-zh="學生領袖回收組成員">Student Leader & Recycling Team</h3>
+                  <p class="i18n" data-en="Served as student leader, responsible for campus recycling activities and community children storytelling services, developed organizational skills and sense of social responsibility." data-zh="擔任學生領袖，負責校園環保回收活動與社區兒童故事服務，培養組織執行力與社會責任感。">Served as student leader, responsible for campus recycling activities and community children storytelling services, developed organizational skills and sense of social responsibility.</p>
+                </div>
+                <div class="page-corner"></div>
+              </div>
+            </div>
+
+            <div class="book-page" data-page="5">
+              <div class="page-inner">
+                <div class="book-icon"><i class="fas fa-flag"></i></div>
+                <div class="experience-book-item">
+                  <div class="book-date">Jul 2024</div>
+                  <h3 class="i18n" data-en="Beijing-HK-Macao Youth Exchange Camp" data-zh="京港澳青年交流夏令營">Beijing-HK-Macao Youth Exchange Camp</h3>
+                  <p class="i18n" data-en="Participated in exchange activities at the Chinese University of Hong Kong, visited government institutions and historical sites, deepened understanding of national development and cross-regional culture." data-zh="參與香港中文大學開營儀式，走訪政府機構與歷史地標，深化對國家發展與跨區域文化的認識。">Participated in exchange activities at the Chinese University of Hong Kong, visited government institutions and historical sites, deepened understanding of national development and cross-regional culture.</p>
+                </div>
+                <div class="page-corner"></div>
+              </div>
+            </div>
+
+            <div class="book-page" data-page="6">
+              <div class="page-inner">
+                <div class="book-icon"><i class="fas fa-violin"></i></div>
+                <div class="experience-book-item">
+                  <div class="book-date">2021 - 2023</div>
+                  <h3 class="i18n" data-en="Concertmaster, School String Orchestra" data-zh="學校弦樂團首席">Concertmaster, School String Orchestra</h3>
+                  <p class="i18n" data-en="Served as concertmaster for 3 consecutive years, led daily rehearsals and multiple stage performances, trained team management and artistic coordination ability." data-zh="連續三年擔任首席，帶領日常排練與多場舞台演出，鍛煉團隊管理與藝術協調能力。">Served as concertmaster for 3 consecutive years, led daily rehearsals and multiple stage performances, trained team management and artistic coordination ability.</p>
+                </div>
+                <div class="page-corner"></div>
+              </div>
+            </div>
+
+            <div class="book-page" data-page="7">
+              <div class="page-inner">
+                <div class="book-icon"><i class="fas fa-passport"></i></div>
+                <div class="experience-book-item">
+                  <div class="book-date">Apr 2026</div>
+                  <h3 class="i18n" data-en="Consular Protection Ambassador Program" data-zh="領事保護宣傳大使計劃">Consular Protection Ambassador Program</h3>
+                  <p class="i18n" data-en="Completed ambassador training and created promotional materials, deepened understanding of consular protection and international law knowledge." data-zh="完成大使培訓並創作宣傳素材，深化領事保護與國際法相關知識儲備。">Completed ambassador training and created promotional materials, deepened understanding of consular protection and international law knowledge.</p>
+                </div>
+                <div class="page-corner"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button class="book-btn next-btn" id="nextPage">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+      <div class="book-page-indicator fade-in delay-5">
+        <span id="pageIndicator">1 / 8</span>
+      </div>
+
+      <div class="journey-section fade-in delay-6">
+        <div class="journey-section-title">
+          <h3 class="i18n" data-en="Journey Footprints" data-zh="旅程足跡">Journey Footprints</h3>
+          <p class="i18n" data-en="MEMORABLE MOMENTS" data-zh="珍貴瞬間">MEMORABLE MOMENTS</p>
+        </div>
+
+        <div class="journey-timeline">
+          <!-- 小提琴比賽 -->
+          <div class="journey-node">
+            <div class="journey-dot"></div>
+            <div class="journey-content">
+              <div class="journey-title">
+                <h4 class="i18n" data-en="🎻 Violin Competition Moments" data-zh="🎻 小提琴比賽紀實">🎻 Violin Competition Moments</h4>
+                <div class="journey-date">Oct 2022 · Dom Pedro V Theatre, Macau</div>
+              </div>
+              <p class="journey-desc i18n" data-en="Participated in the Asian Students Arts Festival violin competition held at the historic Dom Pedro V Theatre. Captured precious moments of stage performance, award ceremony and the hard-earned trophies and certificates. A memorable milestone in my musical journey." data-zh="參與於崗頂劇院舉辦的亞洲學生藝術節小提琴比賽，記錄下舞台演出、頒獎時刻以及收穫的獎盃與獎狀，是音樂成長路上珍貴的里程碑。">
+                Participated in the Asian Students Arts Festival violin competition held at the historic Dom Pedro V Theatre. Captured precious moments of stage performance, award ceremony and the hard-earned trophies and certificates. A memorable milestone in my musical journey.
+              </p>
+              <div class="film-gallery">
+                <div class="film-strip">
+                  <div class="film-item">
+                    <img src="https://i.postimg.cc/cLfDd2yM/wei-xin-tu-pian-20260625000148-339-6.jpg" alt="Dom Pedro V Theatre" class="film-img zoomable">
+                    <div class="film-caption">Dom Pedro V Theatre</div>
+                  </div>
+                  <div class="film-item">
+                    <img src="https://i.postimg.cc/wTp20Fsz/wei-xin-tu-pian-20260625000152-342-6.jpg" alt="Competition Trophy" class="film-img zoomable">
+                    <div class="film-caption">Competition Trophy</div>
+                  </div>
+                  <div class="film-item">
+                    <img src="https://i.postimg.cc/mrJNMSsR/wei-xin-tu-pian-20260625000149-340-6.jpg" alt="Award Certificate" class="film-img zoomable">
+                    <div class="film-caption">Award Certificate</div>
+                  </div>
+                  <div class="film-item">
+                    <img src="https://i.postimg.cc/sX5SWdmk/wei-xin-tu-pian-20260625000150-341-6.jpg" alt="Performance Photo" class="film-img zoomable">
+                    <div class="film-caption">Live Performance</div>
+                  </div>
+                  <!-- 無縫複製 -->
+                  <div class="film-item">
+                    <img src="https://i.postimg.cc/cLfDd2yM/wei-xin-tu-pian-20260625000148-339-6.jpg" alt="Dom Pedro V Theatre" class="film-img zoomable">
+                    <div class="film-caption">Dom Pedro V Theatre</div>
+                  </div>
+                  <div class="film-item">
+                    <img src="https://i.postimg.cc/wTp20Fsz/wei-xin-tu-pian-20260625000152-342-6.jpg" alt="Competition Trophy" class="film-img zoomable">
+                    <div class="film-caption">Competition Trophy</div>
+                  </div>
+                  <div class="film-item">
+                    <img src="https://i.postimg.cc/mrJNMSsR/wei-xin-tu-pian-20260625000149-340-6.jpg" alt="Award Certificate" class="film-img zoomable">
+                    <div class="film-caption">Award Certificate</div>
+                  </div>
+                  <div class="film-item">
+                    <img src="https://i.postimg.cc/sX5SWdmk/wei-xin-tu-pian-20260625000150-341-6.jpg" alt="Performance Photo" class="film-img zoomable">
+                    <div class="film-caption">Live Performance</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 青島研學 -->
+          <div class="journey-node">
+            <div class="journey-dot"></div>
+            <div class="journey-content">
+              <div class="journey-title">
+                <h4 class="i18n" data-en="🌊 Qingdao Science Research Study Tour" data-zh="🌊 青島科普研學之旅">🌊 Qingdao Science Research Study Tour</h4>
+                <div class="journey-date">Mar 2025 · Qingdao, Shandong</div>
+              </div>
+              <p class="journey-desc i18n" data-en="Embarked on a research-based learning journey in Qingdao, visiting historical sites of the May Fourth Movement, the Zero Point of China's Leveling Origin, and the World War I site museum. Deepened understanding of modern Chinese history while experiencing marine science education at Ocean University of China." data-zh="踏上青島研究性學習之旅，走訪五四運動歷史舊址、中國水準零點與一戰遺址博物館，在海洋大學探索海洋科學，於行走中深化對近現代史的認知。">
+                Embarked on a research-based learning journey in Qingdao, visiting historical sites of the May Fourth Movement, the Zero Point of China's Leveling Origin, and the World War I site museum. Deepened understanding of modern Chinese history while experiencing marine science education at Ocean University of China.
+              </p>
+              <div class="film-gallery">
+                <div class="film-strip">
+                  <div class="film-item">
+                    <img src="https://i.postimg.cc/htFBCk1t/wei-xin-tu-pian-20260625213331-365-6.jpg" alt="May Fourth Square" class="film-img zoomable">
+                    <div class="film-caption">May Fourth Square</div>
+                  </div>
+                  <div class="film-item">
+                    <img src="https://i.postimg.cc/dtCMTWcV/wei-xin-tu-pian-20260625213335-367-6.jpg" alt="WWI Site Museum" class="film-img zoomable">
+                    <div class="film-caption">WWI Site Museum</div>
+                  </div>
+                  <div class="film-item">
+                    <img src="https://i.postimg.cc/NFrnm0St/wei-xin-tu-pian-20260625213338-369-6.jpg" alt="China Leveling Zero Point" class="film-img zoomable">
+                    <div class="film-caption">Leveling Zero Point</div>
+                  </div>
+                  <div class="film-item">
+                    <img src="https://i.postimg.cc/rpZc9Knt/wei-xin-tu-pian-20260625213340-370-6.jpg" alt="Museum Group Photo" class="film-img zoomable">
+                    <div class="film-caption">Museum Group Photo</div>
+                  </div>
+                  <div class="film-item">
+                    <img src="https://i.postimg.cc/qB308B8B/wei-xin-tu-pian-20260625213342-371-6.jpg" alt="Group Memory" class="film-img zoomable">
+                    <div class="film-caption">Group Memory</div>
+                  </div>
+                  <!-- 無縫複製 -->
+                  <div class="film-item">
+                    <img src="https://i.postimg.cc/htFBCk1t/wei-xin-tu-pian-20260625213331-365-6.jpg" alt="May Fourth Square" class="film-img zoomable">
+                    <div class="film-caption">May Fourth Square</div>
+                  </div>
+                  <div class="film-item">
+                    <img src="https://i.postimg.cc/dtCMTWcV/wei-xin-tu-pian-20260625213335-367-6.jpg" alt="WWI Site Museum" class="film-img zoomable">
+                    <div class="film-caption">WWI Site Museum</div>
+                  </div>
+                  <div class="film-item">
+                    <img src="https://i.postimg.cc/NFrnm0St/wei-xin-tu-pian-20260625213338-369-6.jpg" alt="China Leveling Zero Point" class="film-img zoomable">
+                    <div class="film-caption">Leveling Zero Point</div>
+                  </div>
+                  <div class="film-item">
+                    <img src="https://i.postimg.cc/rpZc9Knt/wei-xin-tu-pian-20260625213340-370-6.jpg" alt="Museum Group Photo" class="film-img zoomable">
+                    <div class="film-caption">Museum Group Photo</div>
+                  </div>
+                  <div class="film-item">
+                    <img src="https://i.postimg.cc/qB308B8B/wei-xin-tu-pian-20260625213342-371-6.jpg" alt="Group Memory" class="film-img zoomable">
+                    <div class="film-caption">Group Memory</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 雲南研學 -->
+          <div class="journey-node">
+            <div class="journey-dot"></div>
+            <div class="journey-content">
+              <div class="journey-title">
+                <h4 class="i18n" data-en="🏔️ Yunnan Cultural & Patriotic Study Tour" data-zh="🏔️ 雲南愛國文化研學之旅">🏔️ Yunnan Cultural & Patriotic Study Tour</h4>
+                <div class="journey-date">Nov 2025 · Lijiang & Shangri-La, Yunnan</div>
+              </div>
+              <p class="journey-desc i18n" data-en="A 6-day journey through Yunnan's rich cultural and historical landscapes. Visited the Diqing Red Army Long March Museum to trace revolutionary footprints, experienced Naxi Dongba culture and traditional costumes, engaged in book donation charity activities at local schools, and explored the majestic Jade Dragon Snow Mountain and Blue Moon Valley. A profound journey of patriotism, cultural immersion and personal growth." data-zh="為期六天的雲南研學之旅，走訪迪慶紅軍長征博物館追尋紅色足跡，體驗納西族東巴文化與傳統服飾，走進當地學校開展愛心圖書捐贈，登臨玉龍雪山、漫步藍月谷。在自然與人文的交融中，收穫愛國教育與文化浸潤。">
+                A 6-day journey through Yunnan's rich cultural and historical landscapes. Visited the Diqing Red Army Long March Museum to trace revolutionary footprints, experienced Naxi Dongba culture and traditional costumes, engaged in book donation charity activities at local schools, and explored the majestic Jade Dragon Snow Mountain and Blue Moon Valley. A profound journey of patriotism, cultural immersion and personal growth.
+              </p>
+              <div class="film-gallery">
+                <div class="film-strip">
+                  <div class="film-item">
+                    <img src="https://i.postimg.cc/kGcTxtsb/wei-xin-tu-pian-20260625214733-372-6.jpg" alt="School Departure" class="film-img zoomable">
+                    <div class="film-caption">School Departure</div>
+                  </div>
+                  <div class="film-item">
+                    <img src="https://i.postimg.cc/C1J87Hy4/wei-xin-tu-pian-20260625214737-373-6.jpg" alt="Lashihai Lake" class="film-img zoomable">
+                    <div class="film-caption">Lashihai Lake</div>
+                  </div>
+                  <div class="film-item">
+                    <img src="https://i.postimg.cc/pV6hddRc/wei-xin-tu-pian-20260625214743-377-6.jpg" alt="School Exchange" class="film-img zoomable">
+                    <div class="film-caption">School Exchange</div>
+                  </div>
+                  <div class="film-item">
+                    <img src="https://i.postimg.cc/dDcJTpWn/wei-xin-tu-pian-20260625212745-360-6.jpg" alt="Book Donation" class="film-img zoomable">
+                    <div class="film-caption">Book Donation</div>
+                  </div>
+                  <div class="film-item">
+                    <img src="https://i.postimg.cc/L6Vs16pf/wei-xin-tu-pian-20260625214744-378-6.jpg" alt="Naxi Costume" class="film-img zoomable">
+                    <div class="film-caption">Naxi Costume</div>
+                  </div>
+                  <div class="film-item">
+                    <img src="https://i.postimg.cc/HngprFvL/wei-xin-tu-pian-20260625214745-379-6.jpg" alt="Dongba Script" class="film-img zoomable">
+                    <div class="film-caption">Dongba Script</div>
+                  </div>
+                  <div class="film-item">
+                    <img src="https://i.postimg.cc/VL78wSw9/wei-xin-tu-pian-20260625214746-380-6.jpg" alt="Jade Dragon Snow Mountain" class="film-img zoomable">
+                    <div class="film-caption">Jade Dragon Snow Mtn.</div>
+                  </div>
+                  <div class="film-item">
+                    <img src="https://i.postimg.cc/XYZT0QQr/wei-xin-tu-pian-20260625212750-362-6.jpg" alt="Blue Moon Valley" class="film-img zoomable">
+                    <div class="film-caption">Blue Moon Valley</div>
+                  </div>
+                  <!-- 無縫複製 -->
+                  <div class="film-item">
+                    <img src="https://i.postimg.cc/kGcTxtsb/wei-xin-tu-pian-20260625214733-372-6.jpg" alt="School Departure" class="film-img zoomable">
+                    <div class="film-caption">School Departure</div>
+                  </div>
+                  <div class="film-item">
+                    <img src="https://i.postimg.cc/C1J87Hy4/wei-xin-tu-pian-20260625214737-373-6.jpg" alt="Lashihai Lake" class="film-img zoomable">
+                    <div class="film-caption">Lashihai Lake</div>
+                  </div>
+                  <div class="film-item">
+                    <img src="https://i.postimg.cc/pV6hddRc/wei-xin-tu-pian-20260625214743-377-6.jpg" alt="School Exchange" class="film-img zoomable">
+                    <div class="film-caption">School Exchange</div>
+                  </div>
+                  <div class="film-item">
+                    <img src="https://i.postimg.cc/dDcJTpWn/wei-xin-tu-pian-20260625212745-360-6.jpg" alt="Book Donation" class="film-img zoomable">
+                    <div class="film-caption">Book Donation</div>
+                  </div>
+                  <div class="film-item">
+                    <img src="https://i.postimg.cc/L6Vs16pf/wei-xin-tu-pian-20260625214744-378-6.jpg" alt="Naxi Costume" class="film-img zoomable">
+                    <div class="film-caption">Naxi Costume</div>
+                  </div>
+                  <div class="film-item">
+                    <img src="https://i.postimg.cc/HngprFvL/wei-xin-tu-pian-20260625214745-379-6.jpg" alt="Dongba Script" class="film-img zoomable">
+                    <div class="film-caption">Dongba Script</div>
+                  </div>
+                  <div class="film-item">
+                    <img src="https://i.postimg.cc/VL78wSw9/wei-xin-tu-pian-20260625214746-380-6.jpg" alt="Jade Dragon Snow Mountain" class="film-img zoomable">
+                    <div class="film-caption">Jade Dragon Snow Mtn.</div>
+                  </div>
+                  <div class="film-item">
+                    <img src="https://i.postimg.cc/XYZT0QQr/wei-xin-tu-pian-20260625212750-362-6.jpg" alt="Blue Moon Valley" class="film-img zoomable">
+                    <div class="film-caption">Blue Moon Valley</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 合唱團經歷 -->
+          <div class="journey-node">
+            <div class="journey-dot"></div>
+            <div class="journey-content">
+              <div class="journey-title">
+                <h4 class="i18n" data-en="🎤 Chorus & Vocal Performance Journey" data-zh="🎤 合唱與聲樂演出歷程">🎤 Chorus & Vocal Performance Journey</h4>
+                <div class="journey-date">2025-2026 · Macau</div>
+              </div>
+              <p class="journey-desc i18n" data-en="Active member of the school chorus, participated in the 43rd Inter-school Singing Competition, the 2nd Xian Xinghai Memorial Inter-school Chorus Finals (1                <div class=" film-gallery">
+              <div class="film-strip">
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/855XjDxs/wei-xin-tu-pian-20260626201607-396-6.jpg" alt="43rd Inter-school Singing Competition" class="film-img zoomable">
+                  <div class="film-caption">43rd Inter-school Singing Contest</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/mk9vgBFy/wei-xin-tu-pian-20260626201610-399-6.jpg" alt="Xian Xinghai Chorus Finals" class="film-img zoomable">
+                  <div class="film-caption">Xian Xinghai Chorus Finals</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/bN8CtQ7F/wei-xin-tu-pian-20260626201611-401-6.jpg" alt="3rd Macau Chorus Concert" class="film-img zoomable">
+                  <div class="film-caption">3rd Macau Chorus Concert</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/1tG0md34/wei-xin-tu-pian-20260626201611-400-6.jpg" alt="Campus Sunset Concert" class="film-img zoomable">
+                  <div class="film-caption">Campus Sunset Concert</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/h4Mx2Tzf/wei-xin-tu-pian-20260626201609-398-6.jpg" alt="Chorus Group Photo" class="film-img zoomable">
+                  <div class="film-caption">Chorus Group Photo</div>
+                </div>
+                <!-- 無縫複製 -->
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/855XjDxs/wei-xin-tu-pian-20260626201607-396-6.jpg" alt="43rd Inter-school Singing Competition" class="film-img zoomable">
+                  <div class="film-caption">43rd Inter-school Singing Contest</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/mk9vgBFy/wei-xin-tu-pian-20260626201610-399-6.jpg" alt="Xian Xinghai Chorus Finals" class="film-img zoomable">
+                  <div class="film-caption">Xian Xinghai Chorus Finals</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/bN8CtQ7F/wei-xin-tu-pian-20260626201611-401-6.jpg" alt="3rd Macau Chorus Concert" class="film-img zoomable">
+                  <div class="film-caption">3rd Macau Chorus Concert</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/1tG0md34/wei-xin-tu-pian-20260626201611-400-6.jpg" alt="Campus Sunset Concert" class="film-img zoomable">
+                  <div class="film-caption">Campus Sunset Concert</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/h4Mx2Tzf/wei-xin-tu-pian-20260626201609-398-6.jpg" alt="Chorus Group Photo" class="film-img zoomable">
+                  <div class="film-caption">Chorus Group Photo</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 模擬聯合國 -->
+        <div class="journey-node">
+          <div class="journey-dot"></div>
+          <div class="journey-content">
+            <div class="journey-title">
+              <h4 class="i18n" data-en="🌐 Model United Nations Conference" data-zh="🌐 模擬聯合國大會">🌐 Model United Nations Conference</h4>
+              <div class="journey-date">Dec 2025 · School of the Nations, Macau</div>
+            </div>
+            <p class="journey-desc i18n" data-en="Served as delegate of Egypt on the UN Women Committee. Participated in formal plenary sessions, bloc negotiations and resolution drafting. Practiced diplomatic etiquette, public speaking and cross-cultural negotiation skills, and developed a global perspective on gender equality and international law." data-zh="擔任聯合國婦女委員會埃及代表，全程參與正式全體會議、陣營談判與決議草案撰寫。實戰演練外交禮儀、公開演說與跨文化談判能力，建立性別平等與國際法議題的全球視野。">
+              Served as delegate of Egypt on the UN Women Committee. Participated in formal plenary sessions, bloc negotiations and resolution drafting. Practiced diplomatic etiquette, public speaking and cross-cultural negotiation skills, and developed a global perspective on gender equality and international law.
+            </p>
+            <div class="film-gallery">
+              <div class="film-strip">
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/26Q6Yz6h/wei-xin-tu-pian-20260628142327-455-6.jpg" alt="MUN Opening Ceremony" class="film-img zoomable">
+                  <div class="film-caption">Opening Ceremony</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/6p4Bw9bX/wei-xin-tu-pian-20260628133401-440-6.jpg" alt="Plenary Session" class="film-img zoomable">
+                  <div class="film-caption">Plenary Session</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/9fGVRLjv/wei-xin-tu-pian-20260628133728-442-6.jpg" alt="Bloc Negotiation" class="film-img zoomable">
+                  <div class="film-caption">Bloc Negotiation</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/1XzZdPVb/wei-xin-tu-pian-20260628134219-446-6.jpg" alt="Speech Moment" class="film-img zoomable">
+                  <div class="film-caption">Speech Moment</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/d3SKPX8r/wei-xin-tu-pian-20260628133922-444-6.jpg" alt="Committee Discussion" class="film-img zoomable">
+                  <div class="film-caption">Committee Discussion</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/28VDFkDs/wei-xin-tu-pian-20260628133947-445-6.jpg" alt="Group Photo" class="film-img zoomable">
+                  <div class="film-caption">Delegation Photo</div>
+                </div>
+                <!-- 無縫複製 -->
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/26Q6Yz6h/wei-xin-tu-pian-20260628142327-455-6.jpg" alt="MUN Opening Ceremony" class="film-img zoomable">
+                  <div class="film-caption">Opening Ceremony</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/6p4Bw9bX/wei-xin-tu-pian-20260628133401-440-6.jpg" alt="Plenary Session" class="film-img zoomable">
+                  <div class="film-caption">Plenary Session</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/9fGVRLjv/wei-xin-tu-pian-20260628133728-442-6.jpg" alt="Bloc Negotiation" class="film-img zoomable">
+                  <div class="film-caption">Bloc Negotiation</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/1XzZdPVb/wei-xin-tu-pian-20260628134219-446-6.jpg" alt="Speech Moment" class="film-img zoomable">
+                  <div class="film-caption">Speech Moment</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/d3SKPX8r/wei-xin-tu-pian-20260628133922-444-6.jpg" alt="Committee Discussion" class="film-img zoomable">
+                  <div class="film-caption">Committee Discussion</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/28VDFkDs/wei-xin-tu-pian-20260628133947-445-6.jpg" alt="Group Photo" class="film-img zoomable">
+                  <div class="film-caption">Delegation Photo</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 京港澳夏令營 -->
+        <div class="journey-node">
+          <div class="journey-dot"></div>
+          <div class="journey-content">
+            <div class="journey-title">
+              <h4 class="i18n" data-en="🏙️ Beijing-HK-Macao Youth Exchange Camp" data-zh="🏙️ 京港澳青年交流夏令營">🏙️ Beijing-HK-Macao Youth Exchange Camp</h4>
+              <div class="journey-date">Jul 2024 · Hong Kong & Beijing</div>
+            </div>
+            <p class="journey-desc i18n" data-en="Participated in the youth exchange camp, attended opening ceremony at the Chinese University of Hong Kong, visited ICAC, Bauhinia Square and University of Macau lecture sessions. Exchanged ideas with students from Beijing, deepened understanding of national governance and cross-regional cultural differences, and broadened civic and legal horizons." data-zh="參加京港澳青年交流夏令營，出席香港中文大學開營典禮，走訪廉政公署、紫荊廣場與澳門大學講座，與北京學生深度交流。深化對國家治理與跨區域文化差異的認識，拓展公民與法治視野。">
+              Participated in the youth exchange camp, attended opening ceremony at the Chinese University of Hong Kong, visited ICAC, Bauhinia Square and University of Macau lecture sessions. Exchanged ideas with students from Beijing, deepened understanding of national governance and cross-regional cultural differences, and broadened civic and legal horizons.
+            </p>
+            <div class="film-gallery">
+              <div class="film-strip">
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/QdFy8XGg/wei-xin-tu-pian-20260625000643-352-6.jpg" alt="CUHK Opening Ceremony" class="film-img zoomable">
+                  <div class="film-caption">CUHK Opening Ceremony</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/bJpgtPMt/wei-xin-tu-pian-20260625000635-347-6.jpg" alt="Closing Ceremony" class="film-img zoomable">
+                  <div class="film-caption">Closing Ceremony</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/pLjJcyMY/wei-xin-tu-pian-20260625000637-349-6.jpg" alt="Bauhinia Square" class="film-img zoomable">
+                  <div class="film-caption">Bauhinia Square</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/9MPWLdJL/wei-xin-tu-pian-20260625000640-351-6.jpg" alt="Chinese University of HK" class="film-img zoomable">
+                  <div class="film-caption">Chinese University of HK</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/s27y2PdD/wei-xin-tu-pian-20260625000644-353-6.jpg" alt="Exchange Letters" class="film-img zoomable">
+                  <div class="film-caption">Exchange Letters</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/XYy62Kvw/wei-xin-tu-pian-20260625000632-345-6.jpg" alt="Group Photo" class="film-img zoomable">
+                  <div class="film-caption">Camp Group Photo</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/JhmYbjH4/wei-xin-tu-pian-20260626203711-404-6.jpg" alt="Hong Kong ICAC Visit" class="film-img zoomable">
+                  <div class="film-caption">Hong Kong ICAC Visit</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/TYDtFtr0/wei-xin-tu-pian-20260626203709-403-6.jpg" alt="University of Macau Lecture" class="film-img zoomable">
+                  <div class="film-caption">UM Lecture Session</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/9fJbZKjn/wei-xin-tu-pian-20260626203708-402-6.jpg" alt="Beijing Student Exchange" class="film-img zoomable">
+                  <div class="film-caption">Beijing Student Exchange</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/5NBRjPjK/wei-xin-tu-pian-20260626203714-405-6.jpg" alt="Victoria Harbour" class="film-img zoomable">
+                  <div class="film-caption">Victoria Harbour</div>
+                </div>
+                <!-- 無縫複製 -->
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/QdFy8XGg/wei-xin-tu-pian-20260625000643-352-6.jpg" alt="CUHK Opening Ceremony" class="film-img zoomable">
+                  <div class="film-caption">CUHK Opening Ceremony</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/bJpgtPMt/wei-xin-tu-pian-20260625000635-347-6.jpg" alt="Closing Ceremony" class="film-img zoomable">
+                  <div class="film-caption">Closing Ceremony</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/pLjJcyMY/wei-xin-tu-pian-20260625000637-349-6.jpg" alt="Bauhinia Square" class="film-img zoomable">
+                  <div class="film-caption">Bauhinia Square</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/9MPWLdJL/wei-xin-tu-pian-20260625000640-351-6.jpg" alt="Chinese University of HK" class="film-img zoomable">
+                  <div class="film-caption">Chinese University of HK</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/s27y2PdD/wei-xin-tu-pian-20260625000644-353-6.jpg" alt="Exchange Letters" class="film-img zoomable">
+                  <div class="film-caption">Exchange Letters</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/XYy62Kvw/wei-xin-tu-pian-20260625000632-345-6.jpg" alt="Group Photo" class="film-img zoomable">
+                  <div class="film-caption">Camp Group Photo</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/JhmYbjH4/wei-xin-tu-pian-20260626203711-404-6.jpg" alt="Hong Kong ICAC Visit" class="film-img zoomable">
+                  <div class="film-caption">Hong Kong ICAC Visit</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/TYDtFtr0/wei-xin-tu-pian-20260626203709-403-6.jpg" alt="University of Macau Lecture" class="film-img zoomable">
+                  <div class="film-caption">UM Lecture Session</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/9fJbZKjn/wei-xin-tu-pian-20260626203708-402-6.jpg" alt="Beijing Student Exchange" class="film-img zoomable">
+                  <div class="film-caption">Beijing Student Exchange</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/5NBRjPjK/wei-xin-tu-pian-20260626203714-405-6.jpg" alt="Victoria Harbour" class="film-img zoomable">
+                  <div class="film-caption">Victoria Harbour</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 領袖生與社區服務 -->
+        <div class="journey-node">
+          <div class="journey-dot"></div>
+          <div class="journey-content">
+            <div class="journey-title">
+              <h4 class="i18n" data-en="🤝 Student Leadership & Community Service" data-zh="🤝 學生領袖與社區服務">🤝 Student Leadership & Community Service</h4>
+              <div class="journey-date">2024 · Macau</div>
+            </div>
+            <p class="journey-desc i18n" data-en="Served as school student leader and member of the recycling team, organized campus environmental recycling activities and community children storytelling services. Developed organizational execution, teamwork and sense of social responsibility through hands-on practice." data-zh="擔任校內學生領袖與回收組成員，組織校園環保回收活動與社區兒童故事服務。在親身實踐中培養組織執行力、團隊協作能力與社會責任感。">
+              Served as school student leader and member of the recycling team, organized campus environmental recycling activities and community children storytelling services. Developed organizational execution, teamwork and sense of social responsibility through hands-on practice.
+            </p>
+            <div class="film-gallery">
+              <div class="film-strip">
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/HszJtyxr/wei-xin-tu-pian-20260626221030-412-6.jpg" alt="Children Storytelling Service" class="film-img zoomable">
+                  <div class="film-caption">Children Storytelling</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/j5y2nWm5/wei-xin-tu-pian-20260626221031-413-6.jpg" alt="Volunteer Team Photo" class="film-img zoomable">
+                  <div class="film-caption">Volunteer Team Photo</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/1tsnH3yD/wei-xin-tu-pian-20260626201606-395-6.jpg" alt="Recycling Activity" class="film-img zoomable">
+                  <div class="film-caption">Campus Recycling Activity</div>
+                </div>
+                <!-- 無縫複製 -->
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/HszJtyxr/wei-xin-tu-pian-20260626221030-412-6.jpg" alt="Children Storytelling Service" class="film-img zoomable">
+                  <div class="film-caption">Children Storytelling</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/j5y2nWm5/wei-xin-tu-pian-20260626221031-413-6.jpg" alt="Volunteer Team Photo" class="film-img zoomable">
+                  <div class="film-caption">Volunteer Team Photo</div>
+                </div>
+                <div class="film-item">
+                  <img src="https://i.postimg.cc/1tsnH3yD/wei-xin-tu-pian-20260626201606-395-6.jpg" alt="Recycling Activity" class="film-img zoomable">
+                  <div class="film-caption">Campus Recycling Activity</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- 成就與證書 -->
+  <section class="section" id="achievements">
+    <div class="container">
+      <h2 class="section-title fade-in delay-1 i18n" data-en="Achievements & Certifications" data-zh="成就與證書">Achievements & Certifications</h2>
+      <div class="section-line fade-in delay-2"></div>
+      <p class="section-subtitle fade-in delay-3 i18n" data-en="AWARDS TIMELINE" data-zh="獲獎歷程">AWARDS TIMELINE</p>
+
+      <div class="timeline-wrapper">
+        <div class="timeline-plane" id="timelinePlane">
+          <i class="fas fa-paper-plane"></i>
+        </div>
+
+        <div class="achievement-item fade-in delay-4">
+          <span class="achievement-year">Jun 2026</span>
+          <h4 class="i18n" data-en="Bronze Award, 7th Macao Vocational English Contest" data-zh="第七屆澳門職業英語比賽銅獎">Bronze Award, 7th Macao Vocational English Contest</h4>
+          <p class="i18n" data-en="Bronze award in the student category of the 7th Macao Vocational English Contest." data-zh="第七屆澳門職業英語比賽學生組銅獎。">Bronze award in the student category of the 7th Macao Vocational English Contest.</p>
+          <div class="achievement-image">
+            <img src="https://i.postimg.cc/s206gjWV/wei-xin-tu-pian-20260624211411-323-6.jpg" alt="Vocational English Contest Bronze Award Certificate" class="zoomable">
+          </div>
+        </div>
+
+        <div class="achievement-item fade-in delay-5">
+          <span class="achievement-year">Jun 2026</span>
+          <h4 class="i18n" data-en="Shortlist Award, 7th Macao Vocational English Contest" data-zh="第七屆澳門職業英語比賽入圍獎">Shortlist Award, 7th Macao Vocational English Contest</h4>
+          <p class="i18n" data-en="Student category shortlist award in the 7th Macao Vocational English Contest." data-zh="第七屆澳門職業英語比賽學生組入圍獎項。">Student category shortlist award in the 7th Macao Vocational English Contest.</p>
+          <div class="achievement-image">
+            <img src="https://i.postimg.cc/L8pGc8kY/wei-xin-tu-pian-20260624211410-322-6.jpg" alt="Vocational English Contest Shortlist Award Certificate" class="zoomable">
+          </div>
+        </div>
+
+        <div class="achievement-item fade-in delay-6">
+          <span class="achievement-year">Jun 2026</span>
+          <h4 class="i18n" data-en="Microsoft Office Specialist: Excel Associate (Microsoft 365 Apps)" data-zh="微軟辦公軟件專家：Excel 助理級認證">Microsoft Office Specialist: Excel Associate (Microsoft 365 Apps)</h4>
+          <p class="i18n" data-en="Official Microsoft Office Specialist certification for Excel Associate, validating professional spreadsheet and data processing skills." data-zh="微軟官方Office Specialist認證，驗證專業電子表格與數據處理能力。">Official Microsoft Office Specialist certification for Excel Associate, validating professional spreadsheet and data processing skills.</p>
+          <div class="achievement-image">
+            <img src="https://i.postimg.cc/BQMHyKhy/wei-xin-tu-pian-20260626131244-391-6.jpg" alt="Microsoft Excel Associate Certificate" class="zoomable">
+          </div>
+        </div>
+
+        <div class="achievement-item fade-in delay-4">
+          <span class="achievement-year">Apr 2026</span>
+          <h4 class="i18n" data-en="Consular Protection Ambassador Commendation Award" data-zh="領事保護宣傳大使嘉許獎">Consular Protection Ambassador Commendation Award</h4>
+          <p class="i18n" data-en="Recognition award for promotional material creation in the ambassador program." data-zh="宣傳素材作品榮獲嘉許獎。">Recognition award for promotional material creation in the ambassador program.</p>
+          <div class="achievement-image">
+            <img src="https://i.postimg.cc/9FVpVRkN/wei-xin-tu-pian-20260624211413-325-6.jpg" alt="Consular Protection Commendation Award Certificate" class="zoomable">
+          </div>
+        </div>
+
+        <div class="achievement-item fade-in delay-5">
+          <span class="achievement-year">Apr 2026</span>
+          <h4 class="i18n" data-en="Consular Protection Ambassador Graduation Certificate" data-zh="領事保護宣傳大使結業證書">Consular Protection Ambassador Graduation Certificate</h4>
+          <p class="i18n" data-en="Graduated from the Youth Consular Protection Ambassador training program." data-zh="青年領保宣傳大使培訓計劃結業認證。">Graduated from the Youth Consular Protection Ambassador training program.</p>
+          <div class="achievement-image">
+            <img src="https://i.postimg.cc/zvyxg9np/wei-xin-tu-pian-20260624211407-318-6.jpg" alt="Consular Protection Ambassador Graduation Certificate" class="zoomable">
+          </div>
+        </div>
+
+        <div class="achievement-item fade-in delay-6">
+          <span class="achievement-year">Feb 2026</span>
+          <h4 class="i18n" data-en="AI Multimedia Creation Course Certificate" data-zh="AI多媒體內容創作課程證書">AI Multimedia Creation Course Certificate</h4>
+          <p class="i18n" data-en="Completed 3-hour AI multimedia content creation program at Macau Institute of Management." data-zh="完成澳門管理學院3小時AI多媒體創作課程。">Completed 3-hour AI multimedia content creation program at Macau Institute of Management.</p>
+          <div class="achievement-image">
+            <img src="https://i.postimg.cc/wTcwscNS/wei-xin-tu-pian-20260624211412-324-6.jpg" alt="AI Multimedia Course Certificate" class="zoomable">
+          </div>
+        </div>
+
+        <div class="achievement-item fade-in delay-4">
+          <span class="achievement-year">Dec 2025</span>
+          <h4 class="i18n" data-en="Model UN Delegate Participation Certificate" data-zh="模擬聯合國代表參與證書">Model UN Delegate Participation Certificate</h4>
+          <p class="i18n" data-en="Delegate of UN Women Committee at School of the Nations MUN conference." data-zh="聯國學校模擬聯合國大會聯合國婦女委員會代表。">Delegate of UN Women Committee at School of the Nations MUN conference.</p>
+          <div class="achievement-image">
+            <img src="https://i.postimg.cc/br12Wg8n/wei-xin-tu-pian-20260624211359-308-6.jpg" alt="Model UN Delegate Certificate" class="zoomable">
+          </div>
+        </div>
+
+        <div class="achievement-item fade-in delay-5">
+          <span class="achievement-year">2025</span>
+          <h4 class="i18n" data-en="First Prize, Macau Youth Diplomatic Knowledge Contest" data-zh="澳門青少年外交知識競賽一等獎">First Prize, Macau Youth Diplomatic Knowledge Contest</h4>
+          <p class="i18n" data-en="Top award in the 16th Macau Youth Diplomatic Knowledge Contest." data-zh="第十六屆澳門青少年外交知識競賽最高獎項。">Top award in the 16th Macau Youth Diplomatic Knowledge Contest.</p>
+          <div class="achievement-image">
+            <img src="https://i.postimg.cc/28z4gpqG/wei-xin-tu-pian-20260624211413-326-6.jpg" alt="Diplomatic Knowledge Contest First Prize Certificate" class="zoomable">
+          </div>
+        </div>
+
+        <div class="achievement-item fade-in delay-6">
+          <span class="achievement-year">2025</span>
+          <h4 class="i18n" data-en="ABRSM Grade 7 Violin Performance Certificate" data-zh="ABRSM小提琴七級演奏證書">ABRSM Grade 7 Violin Performance Certificate</h4>
+          <p class="i18n" data-en="Advanced level violin performance certification from ABRSM." data-zh="英國皇家音樂學院聯合委員會小提琴七級高級認證。">Advanced level violin performance certification from ABRSM.</p>
+          <div class="achievement-image">
+            <img src="https://i.postimg.cc/pr5BTKHJ/wei-xin-tu-pian-20260624211410-321-6.jpg" alt="ABRSM Grade 7 Violin Certificate" class="zoomable">
+          </div>
+        </div>
+
+        <div class="achievement-item fade-in delay-4">
+          <span class="achievement-year">2025</span>
+          <h4 class="i18n" data-en="Young Scientist Title, Qingdao Science Museum" data-zh="青島科技館「少年科學家」稱號">Young Scientist Title, Qingdao Science Museum</h4>
+          <p class="i18n" data-en="Honorary title awarded for science exploration and research practice." data-zh="科學探索與研究實踐榮譽稱號。">Honorary title awarded for science exploration and research practice.</p>
+          <div class="achievement-image">
+            <img src="https://i.postimg.cc/QdfK2HLQ/wei-xin-tu-pian-20260624211400-309-6.jpg" alt="Young Scientist Certificate" class="zoomable">
+          </div>
+        </div>
+
+        <div class="achievement-item fade-in delay-5">
+          <span class="achievement-year">Mar 2025</span>
+          <h4 class="i18n" data-en="Research Study Certificate, Ocean University of China" data-zh="中國海洋大學研究性學習證書">Research Study Certificate, Ocean University of China</h4>
+          <p class="i18n" data-en="Completed &quot;Deep Blue Journey&quot; marine life research-based learning program." data-zh="完成「深藍之旅」海洋生命研究性學習項目。">Completed "Deep Blue Journey" marine life research-based learning program.</p>
+          <div class="achievement-image">
+            <img src="https://i.postimg.cc/Qx4WPFZ9/wei-xin-tu-pian-20260624221111-337-6.jpg" alt="Ocean University Research Certificate" class="zoomable">
+          </div>
+        </div>
+
+        <div class="achievement-item fade-in delay-6">
+          <span class="achievement-year">Mar 2025</span>
+          <h4 class="i18n" data-en="Intern Leader Certificate, Panda Travel" data-zh="熊貓旅行社實習領隊證明">Intern Leader Certificate, Panda Travel</h4>
+          <p class="i18n" data-en="Intern tour leader certification for Qingdao study tour program." data-zh="青島研學團實習領隊任職證明。">Intern tour leader certification for Qingdao study tour program.</p>
+          <div class="achievement-image">
+            <img src="https://i.postimg.cc/zBBbD5rw/wei-xin-tu-pian-20260624211358-307-6.jpg" alt="Panda Travel Intern Leader Certificate" class="zoomable">
+          </div>
+        </div>
+
+        <div class="achievement-item fade-in delay-4">
+          <span class="achievement-year">Jul 2025</span>
+          <h4 class="i18n" data-en="Macau Foundation Award for Chinese Language Excellence" data-zh="澳門基金會中文成績優異獎">Macau Foundation Award for Chinese Language Excellence</h4>
+          <p class="i18n" data-en="Awarded by Macau Foundation and DSEDJ for outstanding academic performance in Chinese language in the 2024/2025 academic year." data-zh="2024/2025學年中文成績優異，獲澳門基金會與教青局聯合頒發獎狀。">Awarded by Macau Foundation and DSEDJ for outstanding academic performance in Chinese language in the 2024/2025 academic year.</p>
+          <div class="achievement-image">
+            <img src="https://i.postimg.cc/764DcKtD/wei-xin-tu-pian-20260626131245-392-6.jpg" alt="Macau Foundation Chinese Award Certificate" class="zoomable">
+          </div>
+        </div>
+
+        <div class="achievement-item fade-in delay-5">
+          <span class="achievement-year">Dec 2024</span>
+          <h4 class="i18n" data-en="NCTE Level 4 Written & Spoken English Certificates" data-zh="新概念英語等級考試四級筆試+口語證書">NCTE Level 4 Written & Spoken English Certificates</h4>
+          <p class="i18n" data-en="New Concept Tests of English Level 4, both written and speaking modules passed. Corresponds to CEFR A2+ level." data-zh="新概念英語等級考試四級，筆試與口語雙模塊通過，對應歐盟語言參考架構A2+級別。">New Concept Tests of English Level 4, both written and speaking modules passed. Corresponds to CEFR A2+ level.</p>
+          <div class="achievement-image">
+            <img src="https://i.postimg.cc/MKjsKJZy/wei-xin-tu-pian-20260624211408-319-6.jpg" alt="NCTE Spoken English Certificate" class="zoomable">
+          </div>
+          <div class="achievement-image" style="margin-top: 0.8rem;">
+            <img src="https://i.postimg.cc/hP6k6Chk/wei-xin-tu-pian-20260626131246-393-6.jpg" alt="NCTE Level 4 Written Certificate" class="zoomable">
+          </div>
+        </div>
+
+        <div class="achievement-item fade-in delay-6">
+          <span class="achievement-year">Dec 2024</span>
+          <h4 class="i18n" data-en="Volunteer Basic Training Certificate" data-zh="義工基礎培訓證書">Volunteer Basic Training Certificate</h4>
+          <p class="i18n" data-en="Completed 12-hour volunteer basic training program organized by DSEDJ." data-zh="完成教青局12小時學界義工基礎培訓課程。">Completed 12-hour volunteer basic training program organized by DSEDJ.</p>
+          <div class="achievement-image">
+            <img src="https://i.postimg.cc/7hRQtxHf/wei-xin-tu-pian-20260624211406-316-6.jpg" alt="Volunteer Training Certificate" class="zoomable">
+          </div>
+        </div>
+
+        <div class="achievement-item fade-in delay-4">
+          <span class="achievement-year">2024</span>
+          <h4 class="i18n" data-en="Second Class Award, Catholic School Writing Competition" data-zh="天主教學校徵文比賽乙等獎">Second Class Award, Catholic School Writing Competition</h4>
+          <p class="i18n" data-en="Second prize in the secondary school category of the Catholic Schools Writing Contest." data-zh="天主教學校中小學徵文比賽中學組二等獎。">Second prize in the secondary school category of the Catholic Schools Writing Contest.</p>
+          <div class="achievement-image">
+            <img src="https://i.postimg.cc/T1kXdMTc/wei-xin-tu-pian-20260624211405-315-6.jpg" alt="Writing Competition Second Class Award Certificate" class="zoomable">
+          </div>
+        </div>
+
+        <div class="achievement-item fade-in delay-5">
+          <span class="achievement-year">Jun 2024</span>
+          <h4 class="i18n" data-en="School Student Leader Certificate" data-zh="校內學生領袖證書">School Student Leader Certificate</h4>
+          <p class="i18n" data-en="Recognition for excellent performance as a student leader on campus service team." data-zh="表彰校內服務團隊領袖生的良好表現。">Recognition for excellent performance as a student leader on campus service team.</p>
+          <div class="achievement-image">
+            <img src="https://i.postimg.cc/L8G2gpLw/wei-xin-tu-pian-20260624211404-314-6.jpg" alt="Student Leader Certificate" class="zoomable">
+          </div>
+        </div>
+
+        <div class="achievement-item fade-in delay-6">
+          <span class="achievement-year">Apr 2024</span>
+          <h4 class="i18n" data-en="ABRSM Grade 5 Music Theory (Distinction)" data-zh="ABRSM樂理五級 優異級">ABRSM Grade 5 Music Theory (Distinction)</h4>
+          <p class="i18n" data-en="Passed Grade 5 Music Theory with the highest distinction grade band." data-zh="以最高優異等級通過五級樂理考試。">Passed Grade 5 Music Theory with the highest distinction grade band.</p>
+          <div class="achievement-image">
+            <img src="https://i.postimg.cc/9MF8W40x/wei-xin-tu-pian-20260624211406-317-6.jpg" alt="ABRSM Grade 5 Music Theory Distinction Certificate" class="zoomable">
+          </div>
+        </div>
+
+        <div class="achievement-item fade-in delay-4">
+          <span class="achievement-year">2023-2024</span>
+          <h4 class="i18n" data-en="Third Prize for Academic Achievement" data-zh="學業成績三等獎">Third Prize for Academic Achievement</h4>
+          <p class="i18n" data-en="Awarded for outstanding academic performance in the 2023-2024 academic year." data-zh="2023-2024學年學業表現優異，榮獲三等獎。">Awarded for outstanding academic performance in the 2023-2024 academic year.</p>
+          <div class="achievement-image">
+            <img src="https://i.postimg.cc/R0GdbMdG/wei-xin-tu-pian-20260624211409-320-6.jpg" alt="Academic Achievement Third Prize Certificate" class="zoomable">
+          </div>
+        </div>
+
+        <div class="achievement-item fade-in delay-5">
+          <span class="achievement-year">2023</span>
+          <h4 class="i18n" data-en="ABRSM Grade 5 Violin Performance Certificate" data-zh="ABRSM小提琴五級演奏證書">ABRSM Grade 5 Violin Performance Certificate</h4>
+          <p class="i18n" data-en="Official Level 2 Certificate in Music Performance (Grade 5 Violin) from ABRSM." data-zh="英國皇家音樂學院聯合委員會小提琴五級演奏認證。">Official Level 2 Certificate in Music Performance (Grade 5 Violin) from ABRSM.</p>
+          <div class="achievement-image">
+            <img src="https://i.postimg.cc/pr5BTKHJ/wei-xin-tu-pian-20260624211410-321-6.jpg" alt="ABRSM Grade 5 Violin Certificate" class="zoomable">
+          </div>
+        </div>
+
+        <div class="achievement-item fade-in delay-6">
+          <span class="achievement-year">Oct 2022</span>
+          <h4 class="i18n" data-en="2nd Runner-Up, Asian Students Arts Festival Violin Solo" data-zh="亞洲學生藝術節小提琴獨奏季軍">2nd Runner-Up, Asian Students Arts Festival Violin Solo</h4>
+          <p class="i18n" data-en="Western Grade 5 category solo performance award at the Asian Students Arts Festival." data-zh="亞洲學生藝術節西洋樂五級組獨奏獎項。">Western Grade 5 category solo performance award at the Asian Students Arts Festival.</p>
+          <div class="achievement-image">
+            <img src="https://i.postimg.cc/2yCzj7hB/wei-xin-tu-pian-20260624211403-313-6.jpg" alt="Violin Solo 2nd Runner-Up Certificate" class="zoomable">
+          </div>
+        </div>
+
+        <div class="achievement-item fade-in delay-4">
+          <span class="achievement-year">Oct 2022</span>
+          <h4 class="i18n" data-en="1st Runner-Up, Asian Students Arts Festival Violin Duo" data-zh="亞洲學生藝術節小提琴二重奏亞軍">1st Runner-Up, Asian Students Arts Festival Violin Duo</h4>
+          <p class="i18n" data-en="First runner-up award in the Violin Duo category at the Asian Students Arts Festival." data-zh="亞洲學生藝術節小提琴二重奏組亞軍獎項。">First runner-up award in the Violin Duo category at the Asian Students Arts Festival.</p>
+          <div class="achievement-image">
+            <img src="https://i.postimg.cc/W1z1J8Kn/wei-xin-tu-pian-20260624211402-312-6.jpg" alt="Violin Duo 1st Runner-Up Certificate" class="zoomable">
+          </div>
+        </div>
+
+        <div class="achievement-item fade-in delay-5">
+          <span class="achievement-year">Oct 2022</span>
+          <h4 class="i18n" data-en="Honorable Mention, Asian Students Arts Festival Violin Duo" data-zh="亞洲學生藝術節小提琴二重奏優異獎">Honorable Mention, Asian Students Arts Festival Violin Duo</h4>
+          <p class="i18n" data-en="Honorable mention recognition in the Violin Duo preliminary round." data-zh="小提琴二重奏初賽優異獎。">Honorable mention recognition in the Violin Duo preliminary round.</p>
+          <div class="achievement-image">
+            <img src="https://i.postimg.cc/GtPHqpJL/wei-xin-tu-pian-20260624211401-311-6.jpg" alt="Violin Duo Honorable Mention Certificate" class="zoomable">
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品集 -->
+  <section class="section section-alt" id="portfolio">
+    <div class="container">
+      <h2 class="section-title fade-in delay-1 i18n" data-en="Research & Portfolio" data-zh="研究與作品集">Research & Portfolio</h2>
+      <div class="section-line fade-in delay-2"></div>
+      <p class="section-subtitle fade-in delay-3 i18n" data-en="MY WORKS" data-zh="個人作品">MY WORKS</p>
+
+      <div class="portfolio-grid">
+        <div class="portfolio-card fade-in delay-4">
+          <div class="portfolio-cover">
+            <img src="https://i.postimg.cc/hGVZbwvm/wei-xin-tu-pian-20260628134553-448-6.jpg" alt="Consular Protection Award Video">
+            <span class="portfolio-tag i18n" data-en="Video Work" data-zh="影片作品">Video Work</span>
+          </div>
+          <div class="portfolio-body">
+            <h4 class="i18n" data-en="Consular Protection Ambassador Award-winning Video" data-zh="領事保護大使獲獎宣傳影片">Consular Protection Ambassador Award-winning Video</h4>
+            <p class="i18n" data-en="Promotional video created for the Youth Consular Protection Ambassador Program, won the Commendation Award. Integrates legal knowledge and visual storytelling to raise public awareness of consular protection." data-zh="為青年領事保護大使計劃創作的宣傳影片，榮獲嘉許獎。融合法律知識與視覺敘事，提升公眾領事保護意識。">
+              Promotional video created for the Youth Consular Protection Ambassador Program, won the Commendation Award. Integrates legal knowledge and visual storytelling to raise public awareness of consular protection.
+            </p>
+            <a href="https://youtu.be/BQnMOyKnJz0" target="_blank" class="portfolio-link">
+              <span class="i18n" data-en="View Work" data-zh="查看作品">View Work</span>
+              <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="portfolio-card fade-in delay-5">
+          <div class="portfolio-cover">
+            <img src="https://i.postimg.cc/NMYJN4rt/wei-xin-tu-pian-20260628134553-449-6.jpg" alt="Vocational English Contest Bronze Award Video">
+            <span class="portfolio-tag i18n" data-en="Contest Work" data-zh="競賽作品">Contest Work</span>
+          </div>
+          <div class="portfolio-body">
+            <h4 class="i18n" data-en="7th Macao Vocational English Contest Bronze Award Entry" data-zh="第七屆澳門職業英語比賽銅獎作品">7th Macao Vocational English Contest Bronze Award Entry</h4>
+            <p class="i18n" data-en="English vocational presentation video for the contest, won Bronze Award in student category. Demonstrates professional English expression and workplace communication skills." data-zh="參賽職業英語展示影片，榮獲學生組銅獎。展現專業英語表達與職場溝通能力。">
+              English vocational presentation video for the contest, won Bronze Award in student category. Demonstrates professional English expression and workplace communication skills.
+            </p>
+            <a href="https://youtu.be/xtdsvnKxqdg" target="_blank" class="portfolio-link">
+              <span class="i18n" data-en="View Work" data-zh="查看作品">View Work</span>
+              <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="portfolio-card fade-in delay-6">
+          <div class="portfolio-cover">
+            <img src="https://i.postimg.cc/6qPhNLTt/wei-xin-tu-pian-20260628135406-450-6.jpg" alt="Lin Zexu Macau History Research">
+            <span class="portfolio-tag i18n" data-en="History Research" data-zh="歷史研究">History Research</span>
+          </div>
+          <div class="portfolio-body">
+            <h4 class="i18n" data-en="Lin Zexu's Inspection of Macau Historical Research Video" data-zh="林則徐巡視澳門歷史研究影片">Lin Zexu's Inspection of Macau Historical Research Video</h4>
+            <p class="i18n" data-en="Group research video on Lin Zexu's inspection tour of Macau. Conducted historical document research and on-site investigation, systematically sorting out the historical background and significance of Sino-Portuguese relations." data-zh="關於林則徐巡視澳門的小組研究影片。進行史料考證與實地考察，系統梳理中葡關係的歷史背景與時代意義。">
+              Group research video on Lin Zexu's inspection tour of Macau. Conducted historical document research and on-site investigation, systematically sorting out the historical background and significance of Sino-Portuguese relations.
+            </p>
+            <a href="https://youtu.be/PaD4cehVzUY?feature=shared" target="_blank" class="portfolio-link">
+              <span class="i18n" data-en="View Work" data-zh="查看作品">View Work</span>
+              <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="portfolio-card fade-in delay-4">
+          <div class="portfolio-cover">
+            <img src="https://i.postimg.cc/vBNn18MY/wei-xin-tu-pian-20260628141535-452-6.jpg" alt="Marital Quality Research in Macau">
+            <span class="portfolio-tag i18n" data-en="Social Research" data-zh="社會研究">Social Research</span>
+          </div>
+          <div class="portfolio-body">
+            <h4 class="i18n" data-en="Research on Influence Mechanism of Physical Appearance on Marital Quality in Macau" data-zh="澳門地區客體外貌條件對婚姻質量的影響機制調查">Research on Influence Mechanism of Physical Appearance on Marital Quality in Macau</h4>
+            <p class="i18n" data-en="Social science research report focusing on Macau regional samples. Designed questionnaire survey and data analysis, explored the correlation between appearance conditions and marital quality from sociological and legal perspectives." data-zh="聚焦澳門地區樣本的社會科學研究報告。設計問卷調查與數據分析，從社會學與法學視角探討外貌條件與婚姻質量的關聯機制。">
+              Social science research report focusing on Macau regional samples. Designed questionnaire survey and data analysis, explored the correlation between appearance conditions and marital quality from sociological and legal perspectives.
+            </p>
+            <a href="https://canva.link/atlg6vo1fxqjuct" target="_blank" class="portfolio-link">
+              <span class="i18n" data-en="View Work" data-zh="查看作品">View Work</span>
+              <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="portfolio-card fade-in delay-5">
+          <div class="portfolio-cover">
+            <img src="https://i.postimg.cc/QNv6wh7z/wei-xin-tu-pian-20260628141713-453-6.jpg" alt="Chernobyl Nuclear Disaster Research">
+            <span class="portfolio-tag i18n" data-en="Physics Research" data-zh="物理研究">Physics Research</span>
+          </div>
+          <div class="portfolio-body">
+            <h4 class="i18n" data-en="Chernobyl Nuclear Disaster Physics Research Report" data-zh="車諾比核災難物理研究報告">Chernobyl Nuclear Disaster Physics Research Report</h4>
+            <p class="i18n" data-en="In-depth physics research report on the Chernobyl nuclear accident. Analyzed the causes of the accident, mechanism of radiation diffusion and long-term social impact, combined with field visit materials to complete the research." data-zh="針對車諾比核事故的深度物理研究報告。分析事故成因、輻射擴散機制與長期社會影響，結合實地走訪資料完成研究。">
+              In-depth physics research report on the Chernobyl nuclear accident. Analyzed the causes of the accident, mechanism of radiation diffusion and long-term social impact, combined with field visit materials to complete the research.
+            </p>
+            <a href="https://canva.link/3s76g11j5s1q89b" target="_blank" class="portfolio-link">
+              <span class="i18n" data-en="View Work" data-zh="查看作品">View Work</span>
+              <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="portfolio-card fade-in delay-6">
+          <div class="portfolio-cover">
+            <img src="https://i.postimg.cc/HLSz2gH0/wei-xin-tu-pian-20260628141714-454-6.jpg" alt="Hemophilia A Biology Research">
+            <span class="portfolio-tag i18n" data-en="Biology Research" data-zh="生物研究">Biology Research</span>
+          </div>
+          <div class="portfolio-body">
+            <h4 class="i18n" data-en="Hemophilia A: Facts You Need to Know" data-zh="血友病A醫學科普研究報告">Hemophilia A: Facts You Need to Know</h4>
+            <p class="i18n" data-en="Group biology research report covering genetic causes, inheritance patterns, symptoms, treatments and latest research progress of Hemophilia A. Presented with standardized academic format and clear logical structure." data-zh="小組生物學研究報告，涵蓋血友病A的遺傳成因、遺傳模式、症狀、治療方案與最新研究進展。以規範化學術格式呈現，邏輯架構清晰。">
+              Group biology research report covering genetic causes, inheritance patterns, symptoms, treatments and latest research progress of Hemophilia A. Presented with standardized academic format and clear logical structure.
+            </p>
+            <a href="https://canva.link/vkk1bkjw8efjqa9" target="_blank" class="portfolio-link">
+              <span class="i18n" data-en="View Work" data-zh="查看作品">View Work</span>
+              <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 聯繫我 -->
+  <section class="section" id="contact">
+    <div class="container">
+      <h2 class="section-title fade-in delay-1 i18n" data-en="Contact Me" data-zh="聯繫我">Contact Me</h2>
+      <div class="section-line fade-in delay-2"></div>
+      <p class="section-subtitle fade-in delay-3 i18n" data-en="GET IN TOUCH" data-zh="聯絡方式">GET IN TOUCH</p>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item fade-in delay-4">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <strong class="i18n" data-en="Email" data-zh="郵箱">Email</strong>
+              <span>hhulu0397@gmail.com</span>
+            </div>
+          </div>
+
+          <div class="contact-item fade-in delay-5">
+            <i class="fas fa-phone-alt"></i>
+            <div>
+              <strong class="i18n" data-en="Phone" data-zh="電話">Phone</strong>
+              <span>(+853) 6829 6332</span>
+            </div>
+          </div>
+
+          <div class="contact-item fade-in delay-6">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <strong class="i18n" data-en="Address" data-zh="地址">Address</strong>
+              <span>TRAVESSA DA CONCÓRDIA NO.97<br>EDF KA IENG GARDEN BL.5 3/P<br>MACAU</span>
+            </div>
+          </div>
+
+          <div class="contact-item fade-in delay-4">
+            <i class="fas fa-clock"></i>
+            <div>
+              <strong class="i18n" data-en="Available Time" data-zh="可聯繫時間">Available Time</strong>
+              <span class="i18n" data-en="Mon - Sun, 10:00 - 20:00" data-zh="周一至周日 10:00 - 20:00">Mon - Sun, 10:00 - 20:00</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form fade-in delay-5" id="contactForm">
+          <h3 class="i18n" data-en="Send me a message" data-zh="給我留言">Send me a message</h3>
+          <div class="form-group">
+            <label for="name" class="i18n" data-en="Your Name" data-zh="您的姓名">Your Name</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="form-group">
+            <label for="email" class="i18n" data-en="Your Email" data-zh="您的郵箱">Your Email</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="form-group">
+            <label for="message" class="i18n" data-en="Message" data-zh="留言內容">Message</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn">
+            <span class="i18n" data-en="Send Message" data-zh="發送留言">Send Message</span>
+            <i class="fas fa-paper-plane" style="margin-left: 0.5rem;"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 HU KEI LAM (Kelly). All Rights Reserved. Personal CV Website💗</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <div class="modal-overlay" id="successModal">
+    <div class="modal">
+      <button class="modal-close" id="closeModal">
+        <i class="fas fa-times"></i>
+      </button>
+      <div class="modal-icon">
+        <i class="fas fa-check-circle"></i>
+      </div>
+      <h3 class="i18n" data-en="Message Sent!" data-zh="留言已發送！">Message Sent!</h3>
+      <p class="i18n" data-en="Thank you for reaching out. I will get back to you as soon as possible." data-zh="感謝您的聯繫，我會盡快回覆您。">Thank you for reaching out. I will get back to you as soon as possible.</p>
+      <button class="btn" id="confirmModal">
+        <span class="i18n" data-en="Got it" data-zh="我知道了">Got it</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="lightbox-overlay" id="lightboxOverlay">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">
+      <i class="fas fa      <i class=" fas fa-times"></i>
+    </button>
+    <img src="" alt="Enlarged preview" class="lightbox-image" id="lightboxImage">
+  </div>
+
+  <script>
+    // DOM 元素緩存
+    const navbar = document.getElementById('navbar');
+    const backToTop = document.getElementById('backToTop');
+    const book = document.getElementById('book');
+    const pages = document.querySelectorAll('.book-page');
+    const prevBtn = document.getElementById('prevPage');
+    const nextBtn = document.getElementById('nextPage');
+    const pageIndicator = document.getElementById('pageIndicator');
+    const langBtn = document.getElementById('langBtn');
+    const lightboxOverlay = document.getElementById('lightboxOverlay');
+    const lightboxImage = document.getElementById('lightboxImage');
+    const lightboxClose = document.getElementById('lightboxClose');
+    const contactForm = document.getElementById('contactForm');
+    const successModal = document.getElementById('successModal');
+    const closeModal = document.getElementById('closeModal');
+    const confirmModal = document.getElementById('confirmModal');
+    const snowContainer = document.getElementById('snowflakesContainer');
+    let currentPage = 0;
+    const totalPages = pages.length;
+    let currentLang = 'en';
+    // 初始化
+    document.addEventListener('DOMContentLoaded', function() {
+      updateBookPage();
+      initScrollAnimations();
+      createSnowflakes();
+      bindEvents();
+    });
+    // 事件綁定
+    function bindEvents() {
+      // 滾動事件
+      window.addEventListener('scroll', handleScroll);
+      // 回到頂部
+      backToTop.addEventListener('click', scrollToTop);
+      // 翻頁
+      prevBtn.addEventListener('click', prevPage);
+      nextBtn.addEventListener('click', nextPage);
+      // 語言切換
+      langBtn.addEventListener('click', toggleLanguage);
+      // 圖片燈箱
+      document.querySelectorAll('.zoomable').forEach(img => {
+        img.addEventListener('click', function() {
+          openLightbox(this.src);
+        });
+      });
+      lightboxClose.addEventListener('click', closeLightbox);
+      lightboxOverlay.addEventListener('click', function(e) {
+        if (e.target === lightboxOverlay) closeLightbox();
+      });
+      // 表單提交
+      contactForm.addEventListener('submit', handleFormSubmit);
+      // 模態框關閉
+      closeModal.addEventListener('click', closeSuccessModal);
+      confirmModal.addEventListener('click', closeSuccessModal);
+      // 鍵盤ESC關閉燈箱/模態框
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') {
+          closeLightbox();
+          closeSuccessModal();
+        }
+      });
+    }
+    // 滾動處理：導航欄樣式 + 回到頂部按鈕
+    function handleScroll() {
+      if (window.scrollY > 50) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+      if (window.scrollY > 400) {
+        backToTop.classList.add('show');
+      } else {
+        backToTop.classList.remove('show');
+      }
+    }
+    // 平滑滾動到頂部
+    function scrollToTop() {
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      });
+    }
+    // 更新書頁狀態
+    function updateBookPage() {
+      pages.forEach((page, index) => {
+        page.classList.remove('active', 'flipped');
+        if (index < currentPage) {
+          page.classList.add('flipped');
+        } else if (index === currentPage) {
+          page.classList.add('active');
+        }
+      });
+      // 更新按鈕狀態
+      prevBtn.disabled = currentPage === 0;
+      nextBtn.disabled = currentPage === totalPages - 1;
+      // 更新頁碼指示器
+      pageIndicator.textContent = `${currentPage + 1} / ${totalPages}`;
+    }
+    // 上一頁
+    function prevPage() {
+      if (currentPage > 0) {
+        currentPage--;
+        updateBookPage();
+      }
+    }
+    // 下一頁
+    function nextPage() {
+      if (currentPage < totalPages - 1) {
+        currentPage++;
+        updateBookPage();
+      }
+    }
+    // 雙語切換
+    function toggleLanguage() {
+      currentLang = currentLang === 'en' ? 'zh' : 'en';
+      langBtn.textContent = currentLang === 'en' ? '中 / EN' : 'EN / 中';
+      document.querySelectorAll('.i18n').forEach(el => {
+        const text = el.getAttribute(`data-${currentLang}`);
+        if (text) el.textContent = text;
+      });
+      // 更新頁碼語言
+      pageIndicator.textContent = currentLang === 'en' ?
+        `${currentPage + 1} / ${totalPages}` :
+        `第 ${currentPage + 1} 頁 / 共 ${totalPages} 頁`;
+    }
+    // 打開圖片燈箱
+    function openLightbox(src) {
+      lightboxImage.src = src;
+      lightboxOverlay.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+    // 關閉圖片燈箱
+    function closeLightbox() {
+      lightboxOverlay.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+    // 表單提交處理
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      successModal.classList.add('active');
+      contactForm.reset();
+    }
+    // 關閉成功模態框
+    function closeSuccessModal() {
+      successModal.classList.remove('active');
+    }
+    // 滾動淡入動畫（IntersectionObserver 性能優化）
+    function initScrollAnimations() {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, {
+        threshold: 0.1
+      });
+      document.querySelectorAll('.fade-in').forEach(el => {
+        observer.observe(el);
+      });
+    }
+    // 生成飄落裝飾元素
+    function createSnowflakes() {
+      const count = 25;
+      for (let i = 0; i < count; i++) {
+        const snowflake = document.createElement('div');
+        snowflake.className = 'snowflake';
+        snowflake.textContent = '✦';
+        // 隨機樣式
+        snowflake.style.left = Math.random() * 100 + '%';
+        snowflake.style.animationDuration = (Math.random() * 10 + 10) + 's';
+        snowflake.style.animationDelay = (Math.random() * 10) + 's';
+        snowflake.style.opacity = Math.random() * 0.5 + 0.2;
+        snowflake.style.fontSize = (Math.random() * 10 + 8) + 'px';
+        snowContainer.appendChild(snowflake);
+      }
+    }
+  </script>
+
+  <style>
+    /* 補全滾動淡入可見狀態、燈箱、模態框激活樣式 */
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .lightbox-overlay.active {
+      display: flex;
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .lightbox-image {
+      max-width: 90vw;
+      max-height: 90vh;
+      border-radius: 8px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+      animation: zoomIn 0.3s ease;
+    }
+
+    @keyframes zoomIn {
+      from {
+        transform: scale(0.9);
+        opacity: 0;
+      }
+
+      to {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: none;
+      background: rgba(255, 255, 255, 0.2);
+      color: white;
+      font-size: 1.2rem;
+      cursor: pointer;
+      backdrop-filter: blur(4px);
+      transition: background 0.3s ease;
+    }
+
+    .lightbox-close:hover {
+      background: rgba(255, 255, 255, 0.3);
+    }
+
+    .modal-overlay.active {
+      display: flex;
+    }
+
+    .back-to-top.show {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+
+    .hero-name-sub {
+      font-size: 1.2rem;
+      color: var(--primary-dark);
+      margin-top: 0.3rem;
+      margin-bottom: 1.2rem;
+      font-weight: 500;
+      letter-spacing: 2px;
+      opacity: 0.85;
+    }
+
+    /* 修復書頁3D翻轉容器 */
+    .book {
+      position: relative;
+      width: 100%;
+      min-height: 380px;
+      transform-style: preserve-3d;
+    }
+  </style>
+</body>
+
+</html>
+    
+  </body>
+  
+</html>
